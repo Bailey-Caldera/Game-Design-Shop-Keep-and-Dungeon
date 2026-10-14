@@ -12,6 +12,12 @@
 /[Uu]ser[Ss]ettings/
 *.log
 
+#Visual studio code settings
+.vscode/
+
+# #Visual studio solution files
+*.slnx
+
 # MemoryCaptures can get excessive in size.
 # They also could contain extremely sensitive data
 /[Mm]emoryCaptures/
