@@ -266,7 +266,7 @@ GameObject:
   - component: {fileID: 513031029}
   - component: {fileID: 513031034}
   - component: {fileID: 513031033}
-  - component: {fileID: 513031032}
+  - component: {fileID: 513031035}
   m_Layer: 0
   m_Name: Door
   m_TagString: Untagged
@@ -348,18 +348,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: -22.36, y: 50.3, z: -17.57}
---- !u!114 &513031032
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 513031028}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 93008f8969710e6469403471c6e710ac, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Test
 --- !u!114 &513031033
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -375,9 +363,9 @@ MonoBehaviour:
   _Onclicked:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 513031032}
-        m_TargetAssemblyTypeName: Test, Assembly-CSharp
-        m_MethodName: ObjectName
+      - m_Target: {fileID: 513031035}
+        m_TargetAssemblyTypeName: SceneChange, Assembly-CSharp
+        m_MethodName: ChagneScene
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -408,6 +396,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.0000002, y: 0.99999994, z: 0.20000012}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &513031035
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 513031028}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 171a3be0b798f0345a0c32fe2d0ed599, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneChange
+  changeSceneTo: Dungeon
 --- !u!1 &531903476
 GameObject:
   m_ObjectHideFlags: 0

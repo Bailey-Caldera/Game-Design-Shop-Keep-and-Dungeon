@@ -30,7 +30,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 630017493728471443}
   m_Father: {fileID: 1486019667618179440}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1839735485 &637426266187467158
@@ -51,7 +52,7 @@ Tilemap:
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
-      m_AllTileFlags: 1073741825
+      m_AllTileFlags: 1073741827
   m_AnimatedTiles: {}
   m_TileAssetArray:
   - m_RefCount: 1
@@ -62,17 +63,17 @@ Tilemap:
   m_TileMatrixArray:
   - m_RefCount: 1
     m_Data:
-      e00: 1
-      e01: 0
+      e00: 1.000556
+      e01: -1.0005561
       e02: 0
       e03: 0
-      e10: 0
-      e11: 1
-      e12: 0
+      e10: 0.50027806
+      e11: 0.50027806
+      e12: -0.8660253
       e13: 0
-      e20: 0
-      e21: 0
-      e22: 1
+      e20: 0.866507
+      e21: 0.86650693
+      e22: 0.5
       e23: 0
       e30: 0
       e31: 0
@@ -80,7 +81,7 @@ Tilemap:
       e33: 1
   m_TileColorArray:
   - m_RefCount: 1
-    m_Data: {r: 0.20865488, g: 1, b: 0, a: 1}
+    m_Data: {r: 0.16745801, g: 0.78867924, b: 0.0044641574, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -206,7 +207,69 @@ Grid:
   m_CellGap: {x: 0, y: 0, z: 0}
   m_CellLayout: 0
   m_CellSwizzle: 0
---- !u!114 &2235782554259468512
+--- !u!1001 &3112820608476395530
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2379973778532604099}
+    m_Modifications:
+    - target: {fileID: 2561616125481161113, guid: 25cd436a725e2b3428edf6ef5113e74d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2561616125481161113, guid: 25cd436a725e2b3428edf6ef5113e74d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2561616125481161113, guid: 25cd436a725e2b3428edf6ef5113e74d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2561616125481161113, guid: 25cd436a725e2b3428edf6ef5113e74d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2561616125481161113, guid: 25cd436a725e2b3428edf6ef5113e74d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2561616125481161113, guid: 25cd436a725e2b3428edf6ef5113e74d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2561616125481161113, guid: 25cd436a725e2b3428edf6ef5113e74d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2561616125481161113, guid: 25cd436a725e2b3428edf6ef5113e74d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2561616125481161113, guid: 25cd436a725e2b3428edf6ef5113e74d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2561616125481161113, guid: 25cd436a725e2b3428edf6ef5113e74d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3053185004709970171, guid: 25cd436a725e2b3428edf6ef5113e74d, type: 3}
+      propertyPath: m_Name
+      value: Exit
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 25cd436a725e2b3428edf6ef5113e74d, type: 3}
+--- !u!4 &630017493728471443 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2561616125481161113, guid: 25cd436a725e2b3428edf6ef5113e74d, type: 3}
+  m_PrefabInstance: {fileID: 3112820608476395530}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &79502659151395968
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
