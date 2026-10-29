@@ -1,9 +1,12 @@
 using UnityEngine;
+using UnityEngine.AI;
 using UnityEngine.InputSystem;
 
 
 public class PlayerMovement : MonoBehaviour
 {
+
+    [SerializeField] private InventoryManager inventoryMananger;
 
     //Initializing variables inputActions variable to access the InputActionAsset in the Unity Editor
     public InputActionAsset inputActions;
@@ -15,6 +18,8 @@ public class PlayerMovement : MonoBehaviour
     private InputAction moveAction;
     private InputAction mouseAction;
     private InputAction sprintAction;
+    private InputAction shoot;
+    private InputAction inventory;
 
     private InputAction quitAction; // remove later
 
@@ -22,6 +27,7 @@ public class PlayerMovement : MonoBehaviour
     private Vector2 moveInput;
     private Vector2 mouseInput;
     private float sprintInput;
+    private Vector2 attackInput;
 
     private float quitInput; // Remove later
 
@@ -68,6 +74,8 @@ public class PlayerMovement : MonoBehaviour
         moveAction = InputSystem.actions.FindAction("Move");
         mouseAction = InputSystem.actions.FindAction("Look");
         sprintAction = InputSystem.actions.FindAction("Sprint");
+        shoot = InputSystem.actions.FindAction("Attack");
+        inventory = InputSystem.actions.FindAction("Inventory");
 
 
         // Getting the Rigidbody2D component attached to the player object
@@ -83,6 +91,8 @@ public class PlayerMovement : MonoBehaviour
        mouseInput = mouseAction.ReadValue<Vector2>();
        sprintInput = sprintAction.ReadValue<float>();
        quitInput = quitAction.ReadValue<float>(); // remove later
+       attacking();
+       toggleInventory();
     }
     
     private void FixedUpdate()
@@ -187,6 +197,38 @@ public class PlayerMovement : MonoBehaviour
             // Ensuring else statement is getting reached
             //Debug.Log("Player is not sprinting");
             animator.SetBool("isRunning", false);
+        }
+    }
+
+    private void attacking()
+    {
+        //Debug.Log("Mouse button value return " + shoot.ReadValue<float>()); // Testing purposed only
+
+        // Check if Inventory menu open (Or possibly pause) then freeze shooting
+        if (Time.timeScale == 0f)
+        {
+            return;
+        }
+
+        if (shoot.WasPressedThisFrame())
+        {
+            
+            PlayerAttack playerAttack = GetComponent<PlayerAttack>();
+
+            Vector2 playerDirection = mouseWorldPosition2D - rb.position;
+
+            playerAttack.PlayerShooting(playerDirection);
+        }
+    }
+
+    private void toggleInventory()
+    {
+        
+        // Open inventory when I is pressed
+        if (inventory.WasPressedThisFrame())
+        {
+
+            inventoryMananger.ToggleInventory();
         }
     }
 }

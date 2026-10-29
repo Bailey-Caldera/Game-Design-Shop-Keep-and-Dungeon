@@ -128,9 +128,11 @@ GameObject:
   - component: {fileID: 1860716554541050178}
   - component: {fileID: 797546673313763485}
   - component: {fileID: 5172501057813187148}
+  - component: {fileID: 3420474208974590081}
+  - component: {fileID: 4725775685969041025}
   m_Layer: 0
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -145,7 +147,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 5.69482, y: -2.5407, z: 0}
-  m_LocalScale: {x: 0.3, y: 0.33781248, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1389504608183279835}
@@ -284,6 +286,39 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2102deacdce045a4884cd7a61b411370, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
+  inventoryMananger: {fileID: 0}
   inputActions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-  walkSpeed: 1
+  walkSpeed: 2
   mouseSensitivity: 1
+  sprintSpeed: 4
+--- !u!114 &3420474208974590081
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5703944846886583946}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8934111cf41eac04996c7fc0e7571d6b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
+  waitForPlayerDeath: 5
+  healthBar: {fileID: 0}
+  health: 100
+  maxHealth: 100
+--- !u!114 &4725775685969041025
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5703944846886583946}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f10c6b7c5d79cd429bccd410b6eae85, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerAttack
+  bulletPrefab: {fileID: 4299516093533525621, guid: 42e882a606e675d468ea82029e6e7ff0, type: 3}
+  EnemyTransform: {fileID: 8632689172987049617, guid: 0293c771a5ae16145b931bc7eda7f949, type: 3}
+  attackCooldown: 0

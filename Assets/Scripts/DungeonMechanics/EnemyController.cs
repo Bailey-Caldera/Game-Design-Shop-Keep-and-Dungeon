@@ -8,6 +8,8 @@ public class EnemyController : MonoBehaviour
     // Creating a reference to the AIPath component
     private AIPath aiPath;
 
+    private AIDestinationSetter AIDestination;
+
     // Creating a reference to the Animator component
     private Animator animator;
 
@@ -39,6 +41,9 @@ public class EnemyController : MonoBehaviour
         // Getting the AIPath component attached to the enemy object
         aiPath = GetComponent<AIPath>();
 
+        // Getting reference to AI destination using AIDestinationSetter
+        AIDestination = GetComponent<AIDestinationSetter>();
+
         // Getting the Animator component attached to the enemy object
         animator = GetComponentInChildren<Animator>();
 
@@ -47,6 +52,11 @@ public class EnemyController : MonoBehaviour
 
         // Getting the EnemyAttack component attached to the enemy object
         enemyAttack = GetComponent<EnemyAttack>();
+
+        // Getting the PlayerMovement component to gain access to the player transform component
+        playerTransform = FindAnyObjectByType<PlayerMovement>().transform;
+
+        AIDestination.target = playerTransform;
     }
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void Start()

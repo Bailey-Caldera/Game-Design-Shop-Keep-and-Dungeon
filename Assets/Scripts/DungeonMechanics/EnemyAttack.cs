@@ -1,10 +1,13 @@
 using UnityEngine;
+using static PlayerHealth;
 
 public class EnemyAttack : MonoBehaviour
 {
 
     //Creating a reference to the prefab of the bullet to be instantiated when the enemy attacks
     [SerializeField] private GameObject bulletPrefab;
+
+    private PlayerMovement player;
 
     [SerializeField] private Transform playerTransform;
 
@@ -19,6 +22,14 @@ public class EnemyAttack : MonoBehaviour
     private void Start()
     {
         
+    }
+
+    private void Awake()
+    {
+        
+        player = FindAnyObjectByType<PlayerMovement>();
+        
+        playerTransform = player.transform;
     }
 
     // Update is called once per frame
@@ -43,6 +54,7 @@ public class EnemyAttack : MonoBehaviour
         Destroy(bullet.gameObject, 1f);
         
 
+        }
     }
-}
+
 }
