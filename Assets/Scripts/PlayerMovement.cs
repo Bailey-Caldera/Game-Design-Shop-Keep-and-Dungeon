@@ -16,10 +16,14 @@ public class PlayerMovement : MonoBehaviour
     private InputAction mouseAction;
     private InputAction sprintAction;
 
+    private InputAction quitAction; // remove later
+
     // Declaring variables to store the vector values for movement and mouse input
     private Vector2 moveInput;
     private Vector2 mouseInput;
     private float sprintInput;
+
+    private float quitInput; // Remove later
 
     //Creating variables to store rigidbody
     private Rigidbody2D rb;
@@ -58,6 +62,8 @@ public class PlayerMovement : MonoBehaviour
     private void Awake()
     {
 
+        quitAction = InputSystem.actions.FindAction("CloseGame"); // remove later
+
         // Finding the actions for movement and mouse input in the InputActionAsset
         moveAction = InputSystem.actions.FindAction("Move");
         mouseAction = InputSystem.actions.FindAction("Look");
@@ -76,6 +82,7 @@ public class PlayerMovement : MonoBehaviour
        moveInput = moveAction.ReadValue<Vector2>();
        mouseInput = mouseAction.ReadValue<Vector2>();
        sprintInput = sprintAction.ReadValue<float>();
+       quitInput = quitAction.ReadValue<float>(); // remove later
     }
     
     private void FixedUpdate()
@@ -83,9 +90,20 @@ public class PlayerMovement : MonoBehaviour
 
         Move();
         Aiming();
+        CloseGame(); // remove later
         //sprinting();
         //walking();
 
+    }
+
+    // remove later
+    private void CloseGame()
+    {
+        if (quitInput == 1)
+        {
+            Debug.Log("Game close");
+            Application.Quit();
+        }
     }
 
     private void Move()
