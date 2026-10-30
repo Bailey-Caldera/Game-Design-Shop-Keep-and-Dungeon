@@ -1,0 +1,1066 @@
+fileFormatVersion: 2
+guid: cdc9064ae6b70fd4ab6f0cfdf60c5b30
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3927200605044620023
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_0
+  - first:
+      213: 3366256133280053094
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_1
+  - first:
+      213: -8351243951053459158
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_2
+  - first:
+      213: 6773613520639237913
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_3
+  - first:
+      213: 592316550167997323
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_4
+  - first:
+      213: 5733574162251265469
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_5
+  - first:
+      213: 1327671365195017460
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_6
+  - first:
+      213: 6727158746615610988
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_7
+  - first:
+      213: 5224687088780152221
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_8
+  - first:
+      213: -5382104349940871706
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_9
+  - first:
+      213: 3153128724033912565
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_10
+  - first:
+      213: 2710868625816448381
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_11
+  - first:
+      213: 600347315343739551
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_12
+  - first:
+      213: -2620081910629625975
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_13
+  - first:
+      213: 254204479870584479
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_14
+  - first:
+      213: 776109623861415872
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_15
+  - first:
+      213: 7230504496247391730
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_16
+  - first:
+      213: -2966153650256339315
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_17
+  - first:
+      213: 681065460717063221
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_18
+  - first:
+      213: -4982020090204206438
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_19
+  - first:
+      213: 8062704271458186319
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_20
+  - first:
+      213: -564194106304873998
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_21
+  - first:
+      213: 1478015977344904142
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_22
+  - first:
+      213: -1200570659272543553
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_23
+  - first:
+      213: 3201213268703420722
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_24
+  - first:
+      213: -2951309745960294655
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_25
+  - first:
+      213: -5264552846917545470
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_26
+  - first:
+      213: -8542110429965682959
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_27
+  - first:
+      213: -5298097704223196823
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_28
+  - first:
+      213: -6875258610544737733
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_29
+  - first:
+      213: 6330133920138042908
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_30
+  - first:
+      213: -6951833025679862971
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_31
+  - first:
+      213: -3332911103478145481
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_32
+  - first:
+      213: -4211604314035333342
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_33
+  - first:
+      213: 4367419308105484890
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_34
+  - first:
+      213: -3629406956668062184
+    second: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 810
+        height: 185
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905cd9e5bd7cf79c0800000000000000
+      internalID: -3927200605044620023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_1
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 114
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66733273e1857be20800000000000000
+      internalID: 3366256133280053094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_2
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 115
+        width: 76
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2134d09fdb6a1c80800000000000000
+      internalID: -8351243951053459158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_3
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 114
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f1c7fdb95b00e50800000000000000
+      internalID: 6773613520639237913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_4
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 115
+        width: 72
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b295f93c4583800800000000000000
+      internalID: 592316550167997323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_5
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 114
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db53852a25fb19f40800000000000000
+      internalID: 5733574162251265469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 57
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc28e48216dc6210800000000000000
+      internalID: 1327671365195017460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_7
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 57
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e7fafec3bab5d50800000000000000
+      internalID: 6727158746615610988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_8
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 58
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d8f45c931d18840800000000000000
+      internalID: 5224687088780152221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_9
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 58
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed80bdfb9cee45b0800000000000000
+      internalID: -5382104349940871706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_10
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 58
+        width: 10
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe3f175ed922cb20800000000000000
+      internalID: 3153128724033912565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_11
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 58
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d6a8207a0fe9520800000000000000
+      internalID: 2710868625816448381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_12
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 58
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a4ce8d3bcd45800800000000000000
+      internalID: 600347315343739551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_13
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 58
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f8e72526993abd0800000000000000
+      internalID: -2620081910629625975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_14
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 57
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f96cffaa0ad178300800000000000000
+      internalID: 254204479870584479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_15
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 58
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf8505479b45ca00800000000000000
+      internalID: 776109623861415872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_16
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 58
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5c0bdc789e75460800000000000000
+      internalID: 7230504496247391730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_17
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 58
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e1e3f68fa16d6d0800000000000000
+      internalID: -2966153650256339315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_18
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 58
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c04d69d61a37900800000000000000
+      internalID: 681065460717063221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_19
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 56
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ac483bf1f4cdab0800000000000000
+      internalID: -4982020090204206438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_20
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 58
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f443a4d11da74ef60800000000000000
+      internalID: 8062704271458186319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_21
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 58
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9345513749b28f0800000000000000
+      internalID: -564194106304873998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_22
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 57
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecbaef553b7f28410800000000000000
+      internalID: 1478015977344904142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_23
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 57
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2bd46a857b65fe0800000000000000
+      internalID: -1200570659272543553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_24
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 58
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 231a553d18efc6c20800000000000000
+      internalID: 3201213268703420722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_25
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 56
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10763e93c67da07d0800000000000000
+      internalID: -2951309745960294655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_26
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 58
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202553a141d80f6b0800000000000000
+      internalID: -5264552846917545470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_27
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 58
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f67cbd62d3547980800000000000000
+      internalID: -8542110429965682959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_28
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 57
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969b67265306976b0800000000000000
+      internalID: -5298097704223196823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_29
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 56
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b32098b68bc2690a0800000000000000
+      internalID: -6875258610544737733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_30
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 58
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e9a7a034729d750800000000000000
+      internalID: 6330133920138042908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_31
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 58
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 543d58e02b0268f90800000000000000
+      internalID: -6951833025679862971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_32
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 0
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73eda39820f1fb1d0800000000000000
+      internalID: -3332911103478145481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_33
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 0
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227db6fb0306d85c0800000000000000
+      internalID: -4211604314035333342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_34
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 0
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a4fcc98b03c9c30800000000000000
+      internalID: 4367419308105484890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_35
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 0
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 816f7723a91c1adc0800000000000000
+      internalID: -3629406956668062184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d717633a53b2f5c46baf8c97f141bd11
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_0: -3927200605044620023
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_1: 3366256133280053094
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_10: 3153128724033912565
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_11: 2710868625816448381
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_12: 600347315343739551
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_13: -2620081910629625975
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_14: 254204479870584479
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_15: 776109623861415872
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_16: 7230504496247391730
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_17: -2966153650256339315
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_18: 681065460717063221
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_19: -4982020090204206438
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_2: -8351243951053459158
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_20: 8062704271458186319
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_21: -564194106304873998
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_22: 1478015977344904142
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_23: -1200570659272543553
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_24: 3201213268703420722
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_25: -2951309745960294655
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_26: -5264552846917545470
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_27: -8542110429965682959
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_28: -5298097704223196823
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_29: -6875258610544737733
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_3: 6773613520639237913
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_30: 6330133920138042908
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_31: -6951833025679862971
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_32: -3332911103478145481
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_33: -4211604314035333342
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_34: 4367419308105484890
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_35: -3629406956668062184
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_4: 592316550167997323
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_5: 5733574162251265469
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_6: 1327671365195017460
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_7: 6727158746615610988
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_8: 5224687088780152221
+      layers_0004_S.A.D.-Surviving-in-the-Apocalypse-in-Debt_9: -5382104349940871706
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
