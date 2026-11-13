@@ -5,11 +5,11 @@ public class UpdateScriptableInventory : MonoBehaviour
     [SerializeField]
     private InventorySO inventory;
 
+    [SerializeField]
     private GameObject inventoryGrid;
 
     private void Awake()
     {
-        inventoryGrid = gameObject;
 
         for (int i = 0; i < inventoryGrid.transform.childCount; i++)
         {
