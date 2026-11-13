@@ -8,6 +8,8 @@ public class Item : ScriptableObject
     public string itemID;
     public Sprite itemImg;
     public int itemAmt;
+
+    public int priceValue = 0;
 }
 
 public static class ScriptableObjectExtension

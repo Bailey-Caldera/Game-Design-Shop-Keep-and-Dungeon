@@ -12,7 +12,7 @@ public class UISlotHandler : MonoBehaviour, IPointerClickHandler
     public TextMeshProUGUI itemCount;
     public InventoryManager inventoryManager;
 
-    void Awake()
+    void Start()
     {
         if (item != null)
         {

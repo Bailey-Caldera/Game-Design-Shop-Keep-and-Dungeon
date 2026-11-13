@@ -34131,6 +34131,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1655383566}
   - component: {fileID: 1655383567}
+  - component: {fileID: 1655383568}
   m_Layer: 5
   m_Name: ContentCreator
   m_TagString: Untagged
@@ -34199,6 +34200,19 @@ MonoBehaviour:
   m_Spacing: {x: 20, y: 20}
   m_Constraint: 0
   m_ConstraintCount: 2
+--- !u!114 &1655383568
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1655383565}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb9108e0d6e55e34fb2bc85d193389b6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UpdateScriptableInventory
+  inventory: {fileID: 11400000, guid: a9d448b527acf2f4985c7382c25143d2, type: 2}
 --- !u!1 &1669274899
 GameObject:
   m_ObjectHideFlags: 0
