@@ -50,27 +50,27 @@ public class EnenmySpawn : MonoBehaviour
         if (time < 60f)
         {
             // first time interval spawn amount, 4 enemies
-            maxAmount = 4;
+            maxAmount = 10;
         }
         else if (time < 120f)
         {
             // Second time interval spawn amount, 8 enemies
-            maxAmount = 8;
+            maxAmount = 20;
         }
         else if (time < 180f)
         {
             // Third time interval spawn amount, 12 enemies
-            maxAmount = 12;           
+            maxAmount = 30;           
         }
         else if (time < 240f)
         {
             // Fourth time interval spawn amount, 16 enemies
-            maxAmount = 16;
+            maxAmount = 35;
         }
         else
         {
             // Absolute max amount of enemies spawning, 20 enemies
-            maxAmount = 20;
+            maxAmount = 40;
         }   
     }
 

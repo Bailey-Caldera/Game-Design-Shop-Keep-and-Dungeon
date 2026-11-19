@@ -360,7 +360,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: AstarPathfindingProject::Pathfinding.AIDestinationSetter
   version: 1
-  target: {fileID: 1990825811495556271, guid: 9edd88e5a1442ad4ca9ff48bd5cd5459, type: 3}
+  target: {fileID: 0}
 --- !u!114 &6289938016835237144
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -373,7 +373,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3db86127c56bf9a4e8db8afa0b449683, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyController
-  playerTransform: {fileID: 1990825811495556271, guid: 9edd88e5a1442ad4ca9ff48bd5cd5459, type: 3}
+  playerTransform: {fileID: 0}
   attackRange: 3
 --- !u!114 &641504487624253521
 MonoBehaviour:
@@ -388,7 +388,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAttack
   bulletPrefab: {fileID: 4299516093533525621, guid: 4133715bf035a3f43aa5a29250435558, type: 3}
-  playerTransform: {fileID: 1990825811495556271, guid: 9edd88e5a1442ad4ca9ff48bd5cd5459, type: 3}
+  playerTransform: {fileID: 0}
 --- !u!114 &2250732028605784335
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -401,5 +401,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e2df350fc255e114ea4d19ce235b9994, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  maxHealth: 100
-  health: 100
+  maxHealth: 50
+  health: 50

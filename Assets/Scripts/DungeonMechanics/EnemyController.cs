@@ -116,6 +116,10 @@ public class EnemyController : MonoBehaviour
 
     private void InAttackRange ()
     {
+        if (playerTransform == null)
+        {
+            return;
+        }
         
         if (Vector2.Distance(transform.position, playerTransform.position) <= attackRange)
         {
@@ -125,6 +129,7 @@ public class EnemyController : MonoBehaviour
             // Testing that enemy reaches attack state when player is within attack range
             //Debug.Log("Enemy is attacking the player!");
             aiPath.canMove = false;
+            rb.linearVelocity = Vector2.zero;
             enemyAttack.Attack();
 
         }

@@ -13,6 +13,9 @@ public class ChestInteraction : MonoBehaviour
     // Array of possible items to spawn in chest add items in inspector
     [SerializeField] private Item[] possibleItems;
 
+    // Animator for chest interaction animation
+    private Animator animator;
+
     // Creating a reference object to the ChestSpawner Script
     ChestSpawner chestSpawner;
 
@@ -65,6 +68,9 @@ public class ChestInteraction : MonoBehaviour
 
         // Finding the object in the scene with the script ChestSpawner
         chestSpawner = FindAnyObjectByType<ChestSpawner>();
+
+        // Grab animator componenet from child
+        animator = transform.parent.GetComponentInChildren<Animator>();
     }
 
     // Update is called once per frame
@@ -85,6 +91,11 @@ public class ChestInteraction : MonoBehaviour
                 return;
             }
 
+            // Play chest animation
+            animator.SetTrigger("OpenChest");
+
+            StartCoroutine(chestOpening());
+
            // Call RandomSelection to get a random element from inventory array
            chestItem = RandomSelection(sizeOfItemList);
 
@@ -94,11 +105,6 @@ public class ChestInteraction : MonoBehaviour
            // Set not opened to false to avoid repeated opens
            notOpened = false;
 
-           // Call chestsCollected method from ChestSpawner object to reduce the amount of chests left to open
-           chestSpawner.chestsCollected();
-
-           // Destroy chest PERSONAL NOTE: WHEN ANIMATION IS IMPLEMENTED I NEED TO MAKE SURE IT PLAYS BEFORE DESTRUCTION
-           Destroy(transform.parent.gameObject);
         }  
     }
 
@@ -108,6 +114,17 @@ public class ChestInteraction : MonoBehaviour
        int randomIndex = Random.Range(0, size);
 
        return randomIndex;
+    }
+
+    private IEnumerator chestOpening()
+    {
+        yield return new WaitForSeconds(2f);
+
+        // Call chestsCollected method from ChestSpawner object to reduce the amount of chests left to open
+        chestSpawner.chestsCollected();
+
+        // Destroy chest PERSONAL NOTE: WHEN ANIMATION IS IMPLEMENTED I NEED TO MAKE SURE IT PLAYS BEFORE DESTRUCTION
+        Destroy(transform.parent.gameObject);
     }
 
 }

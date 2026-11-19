@@ -28,8 +28,8 @@ public class PlayerBullet : MonoBehaviour
             // Getting referecne to player health script and storing it in variable name
             EnemyHealth enemyHealth = collision.GetComponent<EnemyHealth>();
 
-            // Calling TakeDamage() function in PlayerHealth script
-            enemyHealth.TakeDamage(5f);
+            // Calling TakeDamage() function in enemyHealth script
+            enemyHealth.TakeDamage(10f);
 
             // Destroying bullet prefab
             Destroy(gameObject);

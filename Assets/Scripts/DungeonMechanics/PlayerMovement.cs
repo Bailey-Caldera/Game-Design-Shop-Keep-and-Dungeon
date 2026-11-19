@@ -8,11 +8,16 @@ public class PlayerMovement : MonoBehaviour
 
     [SerializeField] private InventoryManager inventoryMananger;
 
+    [SerializeField] private Animator animator;
+
+    [SerializeField] private Transform characterModel;
+    [SerializeField] private GameObject rifle;
+
     //Initializing variables inputActions variable to access the InputActionAsset in the Unity Editor
     public InputActionAsset inputActions;
 
     //Intialize animator variable to access the Animator component attached to the player object
-    private Animator animator;
+    //private Animator animator;
 
     // Declaring variables to store the actions for movement and mouse input
     private InputAction moveAction;
@@ -20,6 +25,8 @@ public class PlayerMovement : MonoBehaviour
     private InputAction sprintAction;
     private InputAction shoot;
     private InputAction inventory;
+    private InputAction isAiming;
+    private InputAction equipRifle;
 
     private InputAction quitAction; // remove later
 
@@ -53,6 +60,10 @@ public class PlayerMovement : MonoBehaviour
     // Creating a boolean variable to check if the player is walking
    // bool isWalking = false;
 
+   private bool isRifleEquipped = false;
+
+   private bool playerAiming = false;
+
     //Enable action map to use Action map
     private void OnEnable()
     {
@@ -76,13 +87,15 @@ public class PlayerMovement : MonoBehaviour
         sprintAction = InputSystem.actions.FindAction("Sprint");
         shoot = InputSystem.actions.FindAction("Attack");
         inventory = InputSystem.actions.FindAction("Inventory");
+        equipRifle = InputSystem.actions.FindAction("EquipRifle");
+        isAiming = InputSystem.actions.FindAction("Aiming");
 
 
         // Getting the Rigidbody2D component attached to the player object
         rb = GetComponent<Rigidbody2D>();
 
         // Getting animator from child component
-        animator = GetComponentInChildren<Animator>();
+       // animator = GetComponentInChildren<Animator>();
     }
 
     private void Update()
@@ -91,8 +104,10 @@ public class PlayerMovement : MonoBehaviour
        mouseInput = mouseAction.ReadValue<Vector2>();
        sprintInput = sprintAction.ReadValue<float>();
        quitInput = quitAction.ReadValue<float>(); // remove later
+       aiming();
        attacking();
        toggleInventory();
+       equipWeapon();
     }
     
     private void FixedUpdate()
@@ -116,9 +131,25 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
+    public Vector2 AimDirection
+    {
+        get {return playerDirection;}
+    }
+
+    public bool PlayerAiming
+    {
+        get {return playerAiming;}
+    }
+
     private void Move()
     {
-        if ((moveInput.x != 0 || moveInput.y != 0) && sprintInput == 0)
+
+        if (moveInput == Vector2.zero)
+        {
+            rb.linearVelocity = Vector2.zero;
+        }
+
+        else if ((moveInput.x != 0 || moveInput.y != 0) && sprintInput == 0)
         {
             //Ensuring if statement being reached
            // Debug.Log("Entering walkstate");
@@ -151,11 +182,13 @@ public class PlayerMovement : MonoBehaviour
         // Converting player directions to an angle in degrees
         playerRotation = Mathf.Atan2(playerDirection.y, playerDirection.x) * Mathf.Rad2Deg;
 
+        characterModel.rotation = Quaternion.Euler(0f,90f - playerRotation,0f);
+
         //rb.MoveRotation(playerRotation);
         //Testing purposes to verify angle is being calculated correctly
-       // Debug.Log("Player Rotation: " + playerRotation);
+        Debug.Log("Player Rotation: " + playerRotation);
         // Setting the PlayerDirection parameter in the Animator to the calculated player rotation angle
-        animator.SetFloat("PlayerDirection", playerRotation);
+        //animator.SetFloat("PlayerDirection", playerRotation);
     }
 
     private void walking() 
@@ -210,7 +243,7 @@ public class PlayerMovement : MonoBehaviour
             return;
         }
 
-        if (shoot.WasPressedThisFrame())
+        if (shoot.WasPressedThisFrame() && isRifleEquipped && isAiming.IsPressed())
         {
             
             PlayerAttack playerAttack = GetComponent<PlayerAttack>();
@@ -218,6 +251,8 @@ public class PlayerMovement : MonoBehaviour
             Vector2 playerDirection = mouseWorldPosition2D - rb.position;
 
             playerAttack.PlayerShooting(playerDirection);
+
+            animator.SetTrigger("Shoot");
         }
     }
 
@@ -229,6 +264,43 @@ public class PlayerMovement : MonoBehaviour
         {
 
             inventoryMananger.ToggleInventory();
+        }
+    }
+
+    private void equipWeapon()
+    {
+        
+        if (equipRifle.WasPressedThisFrame())
+        {
+
+            isRifleEquipped = !isRifleEquipped;
+
+            if (isRifleEquipped)
+            {
+                animator.SetLayerWeight(1, 1f);
+                rifle.SetActive(true);
+            }
+            else
+            {
+                animator.SetLayerWeight(1, 0f);
+                rifle.SetActive(false);
+            }
+            
+        }
+    }
+
+    private void aiming()
+    {
+        
+        if (isRifleEquipped && isAiming.IsPressed())
+        {
+            playerAiming = true;
+           animator.SetBool("isAiming", true); 
+        }
+        else
+        {
+            playerAiming = false;
+            animator.SetBool("isAiming", false);
         }
     }
 }
