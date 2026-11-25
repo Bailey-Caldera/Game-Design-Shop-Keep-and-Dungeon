@@ -1,0 +1,1590 @@
+fileFormatVersion: 2
+guid: 82b3a2f9702f9d148a353057ba899121
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5998982176990745565
+    second: ~~Game Isometric Tileset_0
+  - first:
+      213: 930268521082305295
+    second: ~~Game Isometric Tileset_1
+  - first:
+      213: 4893017160110912319
+    second: ~~Game Isometric Tileset_2
+  - first:
+      213: -1516604568259624814
+    second: ~~Game Isometric Tileset_3
+  - first:
+      213: -6026721754685030568
+    second: ~~Game Isometric Tileset_4
+  - first:
+      213: 5681465398637200863
+    second: ~~Game Isometric Tileset_5
+  - first:
+      213: 5653278903988558368
+    second: ~~Game Isometric Tileset_6
+  - first:
+      213: 4447907693275414323
+    second: ~~Game Isometric Tileset_7
+  - first:
+      213: 2239150222706535367
+    second: ~~Game Isometric Tileset_8
+  - first:
+      213: -6636782542262405586
+    second: ~~Game Isometric Tileset_9
+  - first:
+      213: -6987468628985143579
+    second: ~~Game Isometric Tileset_10
+  - first:
+      213: -1341982919946297938
+    second: ~~Game Isometric Tileset_11
+  - first:
+      213: 7237758243699580007
+    second: ~~Game Isometric Tileset_12
+  - first:
+      213: 8703987348191596741
+    second: ~~Game Isometric Tileset_13
+  - first:
+      213: 599480740471979846
+    second: ~~Game Isometric Tileset_14
+  - first:
+      213: -2813541815300045006
+    second: ~~Game Isometric Tileset_15
+  - first:
+      213: -5564519630808908001
+    second: ~~Game Isometric Tileset_16
+  - first:
+      213: -1785183920310693921
+    second: ~~Game Isometric Tileset_17
+  - first:
+      213: -3215766719683489047
+    second: ~~Game Isometric Tileset_18
+  - first:
+      213: 5995466510185962007
+    second: ~~Game Isometric Tileset_19
+  - first:
+      213: 3558125458683593286
+    second: ~~Game Isometric Tileset_20
+  - first:
+      213: 4564192026514430147
+    second: ~~Game Isometric Tileset_21
+  - first:
+      213: -291260362096156590
+    second: ~~Game Isometric Tileset_22
+  - first:
+      213: -7960070037640055759
+    second: ~~Game Isometric Tileset_23
+  - first:
+      213: -4234495808421889917
+    second: ~~Game Isometric Tileset_24
+  - first:
+      213: 3998638196344831988
+    second: ~~Game Isometric Tileset_25
+  - first:
+      213: 8775246408219419522
+    second: ~~Game Isometric Tileset_26
+  - first:
+      213: 8730338835244395650
+    second: ~~Game Isometric Tileset_27
+  - first:
+      213: -6939042416973222524
+    second: ~~Game Isometric Tileset_28
+  - first:
+      213: -4457335541094087706
+    second: ~~Game Isometric Tileset_29
+  - first:
+      213: -4377534047327757192
+    second: ~~Game Isometric Tileset_30
+  - first:
+      213: -662962640150495578
+    second: ~~Game Isometric Tileset_31
+  - first:
+      213: 8423252078500128324
+    second: ~~Game Isometric Tileset_32
+  - first:
+      213: 2440938518212273307
+    second: ~~Game Isometric Tileset_33
+  - first:
+      213: -7454367194413495525
+    second: ~~Game Isometric Tileset_34
+  - first:
+      213: 2164564370047776713
+    second: ~~Game Isometric Tileset_35
+  - first:
+      213: 7622333687607779996
+    second: ~~Game Isometric Tileset_36
+  - first:
+      213: -644363140301985576
+    second: ~~Game Isometric Tileset_37
+  - first:
+      213: -2744404169797834132
+    second: ~~Game Isometric Tileset_38
+  - first:
+      213: 154639676991376483
+    second: ~~Game Isometric Tileset_39
+  - first:
+      213: -6176223152068299670
+    second: ~~Game Isometric Tileset_40
+  - first:
+      213: 3191570101411409325
+    second: ~~Game Isometric Tileset_41
+  - first:
+      213: -5375318111206461918
+    second: ~~Game Isometric Tileset_42
+  - first:
+      213: 5373642755182262355
+    second: ~~Game Isometric Tileset_43
+  - first:
+      213: -3714422662171913239
+    second: ~~Game Isometric Tileset_44
+  - first:
+      213: -7947773839778329103
+    second: ~~Game Isometric Tileset_45
+  - first:
+      213: -3788019847670946036
+    second: ~~Game Isometric Tileset_46
+  - first:
+      213: 3628943139898158358
+    second: ~~Game Isometric Tileset_47
+  - first:
+      213: 8702666157369492333
+    second: ~~Game Isometric Tileset_48
+  - first:
+      213: -1648747579651746073
+    second: ~~Game Isometric Tileset_49
+  - first:
+      213: 5040485952367125251
+    second: ~~Game Isometric Tileset_50
+  - first:
+      213: -720224383059386054
+    second: ~~Game Isometric Tileset_51
+  - first:
+      213: 323500218880053482
+    second: ~~Game Isometric Tileset_52
+  - first:
+      213: 255690115127468010
+    second: ~~Game Isometric Tileset_53
+  - first:
+      213: 48411646108917590
+    second: ~~Game Isometric Tileset_54
+  - first:
+      213: -6890823267716485047
+    second: ~~Game Isometric Tileset_55
+  - first:
+      213: -6925540287432889949
+    second: ~~Game Isometric Tileset_56
+  - first:
+      213: -1425730572845963634
+    second: ~~Game Isometric Tileset_57
+  - first:
+      213: -7043686987621629042
+    second: ~~Game Isometric Tileset_58
+  - first:
+      213: -534903286382472139
+    second: ~~Game Isometric Tileset_59
+  - first:
+      213: -6140592587080697320
+    second: ~~Game Isometric Tileset_60
+  - first:
+      213: -2813616017930179712
+    second: ~~Game Isometric Tileset_61
+  - first:
+      213: -7557497029183764115
+    second: ~~Game Isometric Tileset_62
+  - first:
+      213: 2483458643808178461
+    second: ~~Game Isometric Tileset_63
+  - first:
+      213: -4176909120392598593
+    second: ~~Game Isometric Tileset_64
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Stone_Wall_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1048
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd3de69818aa04350800000000000000
+      internalID: 5998982176990745565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tile_Floor_01
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1048
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0bb6d88a4af8ec00800000000000000
+      internalID: 930268521082305295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locker_01
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1036
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f333d4cce2d77e340800000000000000
+      internalID: 4893017160110912319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Locker_02
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1036
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29086243e20f3fae0800000000000000
+      internalID: -1516604568259624814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_Locker_01
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1044
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f31ebbe78cc5ca0800000000000000
+      internalID: -6026721754685030568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_Locker_02
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1044
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd58179adae98de40800000000000000
+      internalID: 5681465398637200863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trashcan_01
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1055
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02a9278f53b747e40800000000000000
+      internalID: 5653278903988558368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_Trashcan_01
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 1057
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f78632b742abd30800000000000000
+      internalID: 4447907693275414323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_Trashcan_02
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 1057
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cbe827934f031f10800000000000000
+      internalID: 2239150222706535367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Gound_01
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 1061
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e267fe4e07965e3a0800000000000000
+      internalID: -6636782542262405586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Gound_02
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1060
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee972a9d46870f90800000000000000
+      internalID: -6987468628985143579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Gound_03
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 1061
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead95f9f4a1506de0800000000000000
+      internalID: -1341982919946297938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Gound_04
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 1060
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c5edd76cea17460800000000000000
+      internalID: 7237758243699580007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Gound_05
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 1061
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c05472a066cac870800000000000000
+      internalID: 8703987348191596741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Gound_06
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 1060
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f3589ae88c15800800000000000000
+      internalID: 599480740471979846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Gound_07
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 1060
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 237455230aa44f8d0800000000000000
+      internalID: -2813541815300045006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Gound_08
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1061
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f72fbb0ead6c2b0800000000000000
+      internalID: -5564519630808908001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_Litter_01
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 1058
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf442bcea0c937e0800000000000000
+      internalID: -1785183920310693921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_Litter_02
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 1059
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e21eb0d43d4f53d0800000000000000
+      internalID: -3215766719683489047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trashcan_Set_01
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 1048
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a9262960d243350800000000000000
+      internalID: 5995466510185962007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Trashcan_Set_02
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1048
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6420c1fb040016130800000000000000
+      internalID: 3558125458683593286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crack_01
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1032
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2506b1c6e3c35fbf0800000000000000
+      internalID: -291260362096156590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crack_02
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1032
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134fb3b9976288190800000000000000
+      internalID: -7960070037640055759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crack_03
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1032
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388f1206f7c0c35c0800000000000000
+      internalID: -4234495808421889917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crack_04
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1032
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff317ef0440e7730800000000000000
+      internalID: 3998638196344831988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crack_05
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 1032
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283e0727d10f7c970800000000000000
+      internalID: 8775246408219419522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crack_06
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1033
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d61f6bfa193bf90800000000000000
+      internalID: -6939042416973222524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crack_07
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 1032
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87cd9d42affdf33c0800000000000000
+      internalID: -4377534047327757192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crack_08
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1033
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4462298132765e470800000000000000
+      internalID: 8423252078500128324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_Litter_03
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 1035
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b946c9056a4ffd120800000000000000
+      internalID: 2440938518212273307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ground_Litter_04
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1036
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b88a71884cc8890800000000000000
+      internalID: -7454367194413495525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boulder_01
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1002
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c92ea51aa18f7c960800000000000000
+      internalID: 7622333687607779996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boulder_02
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1002
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d8e1fb4323ce07f0800000000000000
+      internalID: -644363140301985576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boulder_03
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1002
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a6913b2fae9e9d0800000000000000
+      internalID: -2744404169797834132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boulder_04
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 1002
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c804787f3652200800000000000000
+      internalID: 154639676991376483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Big_Boulder_01
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 968
+        width: 64
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64fc6724c5a94aa0800000000000000
+      internalID: -6176223152068299670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Wall_01
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 1002
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad626af81cba4c20800000000000000
+      internalID: 3191570101411409325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Wall_02
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1002
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ea0d258a80765b0800000000000000
+      internalID: -5375318111206461918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Wall_03
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 1002
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3587d747d93039a40800000000000000
+      internalID: 5373642755182262355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Wall_04
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 1002
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e31593c448b37cc0800000000000000
+      internalID: -3714422662171913239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Wall_05
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 1003
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fdced44dc5d3b190800000000000000
+      internalID: -7947773839778329103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Wall_06
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 1002
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61d68bb0f889c5230800000000000000
+      internalID: 3628943139898158358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Wall_07
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 1002
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6929ecfc87e19e0800000000000000
+      internalID: -1648747579651746073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blood_Wall_08
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 1001
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303603e944763f540800000000000000
+      internalID: 5040485952367125251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wardrobe_01
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 908
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94033c54fb0ee50a0800000000000000
+      internalID: -6890823267716485047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wardrobe_02
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 908
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9e7e93dc983ef90800000000000000
+      internalID: -6925540287432889949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wardrobe_03
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 908
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e862a1c0999c63ce0800000000000000
+      internalID: -1425730572845963634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wardrobe_04
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 908
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8385c9f00ccf3e90800000000000000
+      internalID: -7043686987621629042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_Wardrobe_01
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 916
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534dbf98b44a398f0800000000000000
+      internalID: -534903286382472139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_Wardrobe_02
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 916
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a78a8839b38caa0800000000000000
+      internalID: -6140592587080697320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_Wardrobe_03
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 916
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b2cec832704f8d0800000000000000
+      internalID: -2813616017930179712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_Wardrobe_04
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 916
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d698e684e706e1790800000000000000
+      internalID: -7557497029183764115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_Locker_03
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 916
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d115f868a74077220800000000000000
+      internalID: 2483458643808178461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fallen_Locker_04
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 916
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbbe8e30943a806c0800000000000000
+      internalID: -4176909120392598593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ~~Game Isometric Tileset_0
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 968
+        width: 64
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0718e27281c1f54d867b2ec32032db7
+      internalID: -1201291382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e787957aeb6b1274c948d4b2edfd7e1d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":1,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Big_Boulder_01: -6176223152068299670
+      Blood_Gound_01: -6636782542262405586
+      Blood_Gound_02: -6987468628985143579
+      Blood_Gound_03: -1341982919946297938
+      Blood_Gound_04: 7237758243699580007
+      Blood_Gound_05: 8703987348191596741
+      Blood_Gound_06: 599480740471979846
+      Blood_Gound_07: -2813541815300045006
+      Blood_Gound_08: -5564519630808908001
+      Blood_Wall_01: 3191570101411409325
+      Blood_Wall_02: -5375318111206461918
+      Blood_Wall_03: 5373642755182262355
+      Blood_Wall_04: -3714422662171913239
+      Blood_Wall_05: -7947773839778329103
+      Blood_Wall_06: 3628943139898158358
+      Blood_Wall_07: -1648747579651746073
+      Blood_Wall_08: 5040485952367125251
+      Boulder_01: 7622333687607779996
+      Boulder_02: -644363140301985576
+      Boulder_03: -2744404169797834132
+      Boulder_04: 154639676991376483
+      Crack_01: -291260362096156590
+      Crack_02: -7960070037640055759
+      Crack_03: -4234495808421889917
+      Crack_04: 3998638196344831988
+      Crack_05: 8775246408219419522
+      Crack_06: -6939042416973222524
+      Crack_07: -4377534047327757192
+      Crack_08: 8423252078500128324
+      Fallen_Locker_01: -6026721754685030568
+      Fallen_Locker_02: 5681465398637200863
+      Fallen_Locker_03: 2483458643808178461
+      Fallen_Locker_04: -4176909120392598593
+      Fallen_Trashcan_01: 4447907693275414323
+      Fallen_Trashcan_02: 2239150222706535367
+      Fallen_Wardrobe_01: -534903286382472139
+      Fallen_Wardrobe_02: -6140592587080697320
+      Fallen_Wardrobe_03: -2813616017930179712
+      Fallen_Wardrobe_04: -7557497029183764115
+      Ground_Litter_01: -1785183920310693921
+      Ground_Litter_02: -3215766719683489047
+      Ground_Litter_03: 2440938518212273307
+      Ground_Litter_04: -7454367194413495525
+      Locker_01: 4893017160110912319
+      Locker_02: -1516604568259624814
+      Stone_Wall_01: 5998982176990745565
+      Tile_Floor_01: 930268521082305295
+      Trashcan_01: 5653278903988558368
+      Trashcan_Set_01: 5995466510185962007
+      Trashcan_Set_02: 3558125458683593286
+      Wardrobe_01: -6890823267716485047
+      Wardrobe_02: -6925540287432889949
+      Wardrobe_03: -1425730572845963634
+      Wardrobe_04: -7043686987621629042
+      ~~Game Isometric Tileset_0: -1201291382
+      ~~Game Isometric Tileset_21: 4564192026514430147
+      ~~Game Isometric Tileset_27: 8730338835244395650
+      ~~Game Isometric Tileset_29: -4457335541094087706
+      ~~Game Isometric Tileset_31: -662962640150495578
+      ~~Game Isometric Tileset_35: 2164564370047776713
+      ~~Game Isometric Tileset_46: -3788019847670946036
+      ~~Game Isometric Tileset_48: 8702666157369492333
+      ~~Game Isometric Tileset_51: -720224383059386054
+      ~~Game Isometric Tileset_52: 323500218880053482
+      ~~Game Isometric Tileset_53: 255690115127468010
+      ~~Game Isometric Tileset_54: 48411646108917590
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
