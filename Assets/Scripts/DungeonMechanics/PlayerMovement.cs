@@ -186,7 +186,7 @@ public class PlayerMovement : MonoBehaviour
 
         //rb.MoveRotation(playerRotation);
         //Testing purposes to verify angle is being calculated correctly
-        Debug.Log("Player Rotation: " + playerRotation);
+        //Debug.Log("Player Rotation: " + playerRotation);
         // Setting the PlayerDirection parameter in the Animator to the calculated player rotation angle
         //animator.SetFloat("PlayerDirection", playerRotation);
     }

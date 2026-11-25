@@ -1,7 +1,21 @@
+using System.Collections;
+using Pathfinding;
 using UnityEngine;
 
 public class EnemyHealth : MonoBehaviour
 {
+
+    [SerializeField] private float waitForEnemyDeath = 2f;
+
+    private Collider2D collider2D;
+
+    AIPath enemyAi;
+
+    Animator animator;
+
+    private EnemyController enemy;
+
+    Rigidbody2D rb;
 
     EnenmySpawn enemySpawn;
 
@@ -9,9 +23,13 @@ public class EnemyHealth : MonoBehaviour
 
     public float health;
 
+    private bool isDead = false;
+
     void Awake()
     {
         enemySpawn = FindAnyObjectByType<EnenmySpawn>();
+        enemy = GetComponent<EnemyController>();
+        collider2D = GetComponent<Collider2D>();
     }
 
 
@@ -30,14 +48,44 @@ public class EnemyHealth : MonoBehaviour
 
         Debug.Log("Enemies Health is " + health);
         
-        if (health <= 0)
+        if (health <= 0 && !isDead)
         {
+
+            isDead = true;
+
+            enemy.enabled = false;
+
+            rb = enemy.EnemyRb;
+
+            rb.linearVelocity = Vector2.zero;
+
+            rb.constraints = RigidbodyConstraints2D.FreezeAll;
+
+            enemyAi = enemy.EnemyAIPath;
+
+            enemyAi.canMove = false;
+
+            collider2D.enabled = false;
+
+            StartCoroutine(EnemyDeath());
+
+            animator = enemy.EnemyAnimator;
+
+            animator.SetLayerWeight(1, 0f);
+
+            animator.SetTrigger("Dead");
             
-            Destroy(gameObject);
-
-            enemySpawn.enemyDied();
-
         }
+    }
+
+    private IEnumerator EnemyDeath()
+    {
+        yield return new WaitForSeconds(waitForEnemyDeath);
+
+        Destroy(gameObject);
+
+        enemySpawn.enemyDied();
+
     }
 
 }

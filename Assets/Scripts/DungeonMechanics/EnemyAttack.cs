@@ -7,6 +7,8 @@ public class EnemyAttack : MonoBehaviour
     //Creating a reference to the prefab of the bullet to be instantiated when the enemy attacks
     [SerializeField] private GameObject bulletPrefab;
 
+    [SerializeField] private Transform bulletSpawnPoint;
+
     private PlayerMovement player;
 
     [SerializeField] private Transform playerTransform;
@@ -46,8 +48,8 @@ public class EnemyAttack : MonoBehaviour
 
         if (attackCooldown <= 0)
         {
-        Rigidbody2D bullet = Instantiate(bulletPrefab, transform.position, transform.rotation).GetComponent<Rigidbody2D>();
-        bullet.linearVelocity = (playerTransform.position - transform.position).normalized * 5f;
+        Rigidbody2D bullet = Instantiate(bulletPrefab, bulletSpawnPoint.position, bulletSpawnPoint.rotation).GetComponent<Rigidbody2D>();
+        bullet.linearVelocity = ((Vector2)(playerTransform.position - bulletSpawnPoint.position)).normalized * 5f;
         attackCooldown = 1f;
         //testing to see value of bullet velocity
         //Debug.Log("Bullet Velocity: " + bullet.linearVelocity);

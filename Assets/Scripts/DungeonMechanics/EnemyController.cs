@@ -11,7 +11,9 @@ public class EnemyController : MonoBehaviour
     private AIDestinationSetter AIDestination;
 
     // Creating a reference to the Animator component
-    private Animator animator;
+    [SerializeField] private Animator animator;
+
+    [SerializeField] private GameObject EnemyCharacterModel;
 
     // Creating an object of the class EnemyAttack to access the Attack() method
     private EnemyAttack enemyAttack;
@@ -20,6 +22,21 @@ public class EnemyController : MonoBehaviour
     [SerializeField] private Transform playerTransform;
 
     Rigidbody2D rb;
+
+    public Rigidbody2D EnemyRb
+    {
+        get {return rb;}
+    }
+
+    public Animator EnemyAnimator
+    {
+        get {return animator;}
+    }
+
+    public AIPath EnemyAIPath
+    {
+        get {return aiPath;}
+    }
 
     // Storing the direction of mocement as a Vector2
     Vector2 movementDirection;
@@ -45,7 +62,7 @@ public class EnemyController : MonoBehaviour
         AIDestination = GetComponent<AIDestinationSetter>();
 
         // Getting the Animator component attached to the enemy object
-        animator = GetComponentInChildren<Animator>();
+        //animator = GetComponentInChildren<Animator>();
 
         // Getting the Rigidbody2D component attached to the enemy object
         rb = GetComponent<Rigidbody2D>();
@@ -69,40 +86,21 @@ public class EnemyController : MonoBehaviour
     {
         // Testing purposes to verify the output of the desired velocity from the AIPath component
         //Debug.Log("desiredVelocity: " + aiPath.desiredVelocity);
-        idle();
         running();
         InAttackRange();
 
     }
 
-    private void idle()
-    {
-
-        
-        // Checking if enemy is moving
-        if (aiPath.desiredVelocity.magnitude > 0.1f)
-        {
-            animator.SetBool("isWalking", true);
-            return;
-        }
-
-        enemyAngle = Mathf.Atan2(aiPath.desiredVelocity.y, aiPath.desiredVelocity.x) * Mathf.Rad2Deg;
-
-        //Testing purposes to verify angle is being calculated correctly
-        //Debug.Log("Enemy Angle: " + enemyAngle);
-
-        animator.SetFloat("Direction", enemyAngle);
-
-    }
 
     void running()
     {
-        // Checking if enemy is idle
+        // Checking if enemy is moving
         if (aiPath.desiredVelocity.magnitude <= 0.1f)
         {
-            animator.SetBool("isWalking", false);
+            animator.SetBool("isShooting", true);
             return;
         }
+        else animator.SetBool("isShooting", false);
 
         enemyAngle = Mathf.Atan2(aiPath.desiredVelocity.y, aiPath.desiredVelocity.x) * Mathf.Rad2Deg;
 
@@ -110,7 +108,9 @@ public class EnemyController : MonoBehaviour
         //Debug.Log("Enemy Angle: " + enemyAngle);
 
         // Setting the Direction parameter in the Animator to the calculated enemy angle
-        animator.SetFloat("Direction", enemyAngle);
+        //animator.SetFloat("Direction", enemyAngle);
+
+        EnemyCharacterModel.transform.rotation = Quaternion.Euler(0f,90f - enemyAngle,0f);
 
     }
 
@@ -124,11 +124,21 @@ public class EnemyController : MonoBehaviour
         if (Vector2.Distance(transform.position, playerTransform.position) <= attackRange)
         {
 
-            animator.SetBool("isWalking", false);
+            animator.SetBool("isShooting", true);
+
+            Vector2 attackDirection = playerTransform.position - transform.position;
+
+            enemyAngle = Mathf.Atan2(attackDirection.y, attackDirection.x) * Mathf.Rad2Deg;
+
+            EnemyCharacterModel.transform.rotation = Quaternion.Euler(0f,90f - enemyAngle,0f);
+            
+            
             
             // Testing that enemy reaches attack state when player is within attack range
             //Debug.Log("Enemy is attacking the player!");
             aiPath.canMove = false;
+
+            
             rb.linearVelocity = Vector2.zero;
             enemyAttack.Attack();
 

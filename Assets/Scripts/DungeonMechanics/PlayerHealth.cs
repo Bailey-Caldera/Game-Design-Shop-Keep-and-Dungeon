@@ -42,7 +42,7 @@ public void TakeDamage(float amount)
 
         healthBar.SetHealth(health);
 
-        Debug.Log("Health is " + health); // Testing health is getting lower
+        //Debug.Log("Health is " + health); // Testing health is getting lower
 
         if (health <= 0 && !isDead)
         {
