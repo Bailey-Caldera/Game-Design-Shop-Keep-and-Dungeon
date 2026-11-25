@@ -6,11 +6,16 @@ public class ShopStats : MonoBehaviour
     public int money = 0;
 
     // Varibles for time
-    public int currentActionAmount = 4;
+    public int currentActionAmount;
     public int deltaAction = 0;
     public int maxActions = 4;
     public int currentDay = 1;
     public int lastDay = 5;
+
+    private void Start()
+    {
+        currentActionAmount = maxActions;
+    }
 
     public void GameEnding()
     {
@@ -33,10 +38,6 @@ public class ShopStats : MonoBehaviour
             Debug.Log("Can't Perform Action! Consume more action then player currently have");
             return;
         }
-    }
-
-    public void CommitAction()
-    {
         currentActionAmount = deltaAction;
     }
 

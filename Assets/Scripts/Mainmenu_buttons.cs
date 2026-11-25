@@ -4,11 +4,11 @@ using UnityEngine.SceneManagement;
 public class Mainmenu_buttons : MonoBehaviour
 {
     public void StartGame() {
-        SceneManager.LoadScene("Dungeon");
+        SceneManager.LoadScene("Shop");
     }
 
     public void Continue(){
-        SceneManager.LoadScene("Dungeon");
+        SceneManager.LoadScene("Shop");
     }
 
     public void Settings(){

@@ -4,10 +4,23 @@ using UnityEngine.InputSystem;
 public class ShopMode : MonoBehaviour
 {
     public bool activeShopMode = false;
+    private ShopStats shopStats;
+    public int actionConsume;
 
-    public void ChangeShopMode()
+    private void Start()
     {
-        activeShopMode = !activeShopMode;
+        shopStats = GetComponent<ShopStats>();
+    }
+
+    public void ShopModeOn()
+    {
+        activeShopMode = true;
+        shopStats.UseAction(actionConsume);
+    }
+
+    public void ShopModeOff()
+    {
+        activeShopMode = false;
     }
     
 }

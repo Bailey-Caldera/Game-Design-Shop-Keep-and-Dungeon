@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: ground tile sprite
   m_EditorClassIdentifier: UnityEngine.dll::UnityEngine.Tilemaps.Tile
   m_Sprite: {fileID: 7482667652216324306, guid: 29c4813ba38337c439c141e09bcda4d9, type: 3}
-  m_Color: {r: 0.16745801, g: 0.78867924, b: 0.0044641574, a: 1}
+  m_Color: {r: 0.645283, g: 0.645283, b: 0.645283, a: 1}
   m_Transform:
     e00: 1.000556
     e01: -1.0005561
