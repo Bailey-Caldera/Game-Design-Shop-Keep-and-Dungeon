@@ -13,11 +13,17 @@ public class EnemyAttack : MonoBehaviour
 
     [SerializeField] private Transform playerTransform;
 
+    private AudioSource audioSource;
+
+    [SerializeField] private AudioClip GunShot;
+
     // Creating a variable to store the damage value of the enemy attack
-    private float damage = 10f;
+    private float damage = 5f;
 
     // Creating a variable to store an attack cooldown to prevent the enemy from attacking too frequently
     private float attackCooldown = 1f;
+
+    private float enemyHitCooldown = 0f;
 
   
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -30,6 +36,9 @@ public class EnemyAttack : MonoBehaviour
     {
         
         player = FindAnyObjectByType<PlayerMovement>();
+
+        audioSource = GetComponent<AudioSource>();
+
         
         playerTransform = player.transform;
     }
@@ -38,25 +47,31 @@ public class EnemyAttack : MonoBehaviour
     private void FixedUpdate()
     {
         attackCooldown -= Time.deltaTime;
+        enemyHitCooldown -= Time.deltaTime;
         
     }
 
     public void Attack ()
     {
-        // Testing to see if the Attack() method is being called when the enemy is within attack range of the player
-        //Debug.Log("Enemy is attacking");
 
-        if (attackCooldown <= 0)
+        if (attackCooldown <= 0 && enemyHitCooldown <= 0)
         {
-        Rigidbody2D bullet = Instantiate(bulletPrefab, bulletSpawnPoint.position, bulletSpawnPoint.rotation).GetComponent<Rigidbody2D>();
-        bullet.linearVelocity = ((Vector2)(playerTransform.position - bulletSpawnPoint.position)).normalized * 5f;
-        attackCooldown = 1f;
-        //testing to see value of bullet velocity
-        //Debug.Log("Bullet Velocity: " + bullet.linearVelocity);
-        Destroy(bullet.gameObject, 1f);
+        
+            audioSource.PlayOneShot(GunShot);
+            Rigidbody2D bullet = Instantiate(bulletPrefab, bulletSpawnPoint.position, bulletSpawnPoint.rotation).GetComponent<Rigidbody2D>();
+            bullet.linearVelocity = ((Vector2)(playerTransform.position - bulletSpawnPoint.position)).normalized * 5f;
+            attackCooldown = 1f;
+
+            Destroy(bullet.gameObject, 1f);
         
 
         }
+    }
+
+    public void EnemyHit()
+    {
+        
+        enemyHitCooldown = 1f;
     }
 
 }

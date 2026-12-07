@@ -10,22 +10,24 @@ public class PlayerAttack : MonoBehaviour
 
     [SerializeField] private Transform EnemyTransform;
 
+    private AudioSource audioSource;
+
+    [SerializeField] AudioClip shooting;
+
     public float attackCooldown;
 
     private void Awake()
     {
+        audioSource = GetComponent<AudioSource>();
     }
 
     public void PlayerShooting(Vector2 direction)
     {
 
-        //Debug.Log("PlayerShooting was called");
-        
+        audioSource.PlayOneShot(shooting);
         Rigidbody2D bullet = Instantiate(bulletPrefab, bulletSpawnPoint.position, transform.rotation).GetComponent<Rigidbody2D>();
         bullet.linearVelocity = direction.normalized * 5f;
         attackCooldown = 1f;
-        //testing to see value of bullet velocity
-        //Debug.Log("Bullet Velocity: " + bullet.linearVelocity);
         Destroy(bullet.gameObject, 3f);
     }
 

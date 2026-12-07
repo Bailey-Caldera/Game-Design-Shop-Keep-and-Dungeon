@@ -3,30 +3,17 @@ using UnityEngine;
 public class PlayerBullet : MonoBehaviour
 {
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
-
     private void OnTriggerEnter2D (Collider2D collision)
     {
 
         //Debug.Log( "Entering on trigger"); // Testing purposes
 
         // Checking if bullet hit player
-        if (collision.CompareTag("Enemy"))
+        if (collision.gameObject.layer == LayerMask.NameToLayer("EnemyHitbox"))
         {
 
             // Getting referecne to player health script and storing it in variable name
-            EnemyHealth enemyHealth = collision.GetComponent<EnemyHealth>();
+            EnemyHealth enemyHealth = collision.GetComponentInParent<EnemyHealth>();
 
             // Calling TakeDamage() function in enemyHealth script
             enemyHealth.TakeDamage(10f);
@@ -34,10 +21,9 @@ public class PlayerBullet : MonoBehaviour
             // Destroying bullet prefab
             Destroy(gameObject);
         }
-        else if (collision.CompareTag("Obstacles")) // Cheking if bullet hit wall
+        else if (collision.gameObject.layer == LayerMask.NameToLayer("Obstacles") || collision.gameObject.layer == LayerMask.NameToLayer("Walls"))
         {
-            //Debug.Log("Entering collision with obstacles condition"); // For testing purposes
-            // Destroy bullet
+
             Destroy(gameObject);
         }
         

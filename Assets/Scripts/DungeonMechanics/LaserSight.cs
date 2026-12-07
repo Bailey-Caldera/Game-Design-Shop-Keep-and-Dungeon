@@ -30,14 +30,11 @@ public class LaserSight : MonoBehaviour
 
         laserLine.SetPosition(0, transform.position);
 
-        objectDetected = Physics2D.Raycast(transform.position, direction.AimDirection.normalized, 8f, ~LayerMask.GetMask("EnemyBullet", "Player"));
+        objectDetected = Physics2D.Raycast(transform.position, direction.AimDirection.normalized, 8f, ~LayerMask.GetMask("EnemyBullet", "Player", "DepthDetection"));
 
         if (objectDetected.collider)
         {
 
-            Debug.Log(objectDetected.collider.gameObject.name);
-
-            Debug.Log("Hit Disance: " + objectDetected.distance);
 
             endPoint = new Vector3(objectDetected.point.x, objectDetected.point.y, transform.position.z);
 

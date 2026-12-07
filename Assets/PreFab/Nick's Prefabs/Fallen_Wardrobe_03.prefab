@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 7582904588945649252}
   - component: {fileID: 1864935612745301835}
   - component: {fileID: 2357943991849216044}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Fallen_Wardrobe_03
   m_TagString: Untagged
   m_Icon: {fileID: 0}

@@ -17,10 +17,10 @@ TagManager:
   - EnemyBullet
   - Enemy
   - Player
-  - 
-  - 
-  - 
-  - 
+  - DepthDetection
+  - Walls
+  - EnemyHitbox
+  - PlayerBullet
   - 
   - 
   - 

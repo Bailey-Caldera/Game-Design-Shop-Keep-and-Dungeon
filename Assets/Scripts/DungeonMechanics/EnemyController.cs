@@ -46,7 +46,6 @@ public class EnemyController : MonoBehaviour
     Vector2 currentVelocity;
 
     // Creating a variable to store the attack range of the enemy
-    // Making public for adjusting in the Unity Editor
     public float attackRange = 1.5f;
 
 
@@ -61,9 +60,6 @@ public class EnemyController : MonoBehaviour
         // Getting reference to AI destination using AIDestinationSetter
         AIDestination = GetComponent<AIDestinationSetter>();
 
-        // Getting the Animator component attached to the enemy object
-        //animator = GetComponentInChildren<Animator>();
-
         // Getting the Rigidbody2D component attached to the enemy object
         rb = GetComponent<Rigidbody2D>();
 
@@ -75,17 +71,11 @@ public class EnemyController : MonoBehaviour
 
         AIDestination.target = playerTransform;
     }
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    private void Start()
-    {
-        
-    }
 
     // Update is called once per frame
     private void FixedUpdate()
     {
-        // Testing purposes to verify the output of the desired velocity from the AIPath component
-        //Debug.Log("desiredVelocity: " + aiPath.desiredVelocity);
+
         running();
         InAttackRange();
 
@@ -103,12 +93,6 @@ public class EnemyController : MonoBehaviour
         else animator.SetBool("isShooting", false);
 
         enemyAngle = Mathf.Atan2(aiPath.desiredVelocity.y, aiPath.desiredVelocity.x) * Mathf.Rad2Deg;
-
-        //Testing purposes to verify angle is being calculated correctly
-        //Debug.Log("Enemy Angle: " + enemyAngle);
-
-        // Setting the Direction parameter in the Animator to the calculated enemy angle
-        //animator.SetFloat("Direction", enemyAngle);
 
         EnemyCharacterModel.transform.rotation = Quaternion.Euler(0f,90f - enemyAngle,0f);
 
@@ -134,8 +118,6 @@ public class EnemyController : MonoBehaviour
             
             
             
-            // Testing that enemy reaches attack state when player is within attack range
-            //Debug.Log("Enemy is attacking the player!");
             aiPath.canMove = false;
 
             

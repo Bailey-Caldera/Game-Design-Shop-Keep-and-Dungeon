@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 6934760977079421093}
   - component: {fileID: 2428620524048886787}
   - component: {fileID: 5178605532492015733}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Fallen_Locker_03
   m_TagString: Untagged
   m_Icon: {fileID: 0}

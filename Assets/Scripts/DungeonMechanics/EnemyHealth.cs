@@ -7,11 +7,19 @@ public class EnemyHealth : MonoBehaviour
 
     [SerializeField] private float waitForEnemyDeath = 2f;
 
+    [SerializeField] private Collider2D enemyHitbox;
+
+    private AudioSource audioSource;
+
+    [SerializeField] AudioClip hurt;
+
     private Collider2D collider2D;
 
     AIPath enemyAi;
 
     Animator animator;
+
+    EnemyAttack enemyAttack;
 
     private EnemyController enemy;
 
@@ -30,6 +38,8 @@ public class EnemyHealth : MonoBehaviour
         enemySpawn = FindAnyObjectByType<EnenmySpawn>();
         enemy = GetComponent<EnemyController>();
         collider2D = GetComponent<Collider2D>();
+        enemyAttack = GetComponent<EnemyAttack>();
+        audioSource = GetComponent<AudioSource>();
     }
 
 
@@ -43,6 +53,10 @@ public class EnemyHealth : MonoBehaviour
 
     public void TakeDamage(float amount)
     {
+
+        enemyAttack.EnemyHit();
+
+        audioSource.PlayOneShot(hurt);
 
         health -= amount;
 
@@ -66,6 +80,8 @@ public class EnemyHealth : MonoBehaviour
             enemyAi.canMove = false;
 
             collider2D.enabled = false;
+
+            enemyHitbox.enabled = false;
 
             StartCoroutine(EnemyDeath());
 

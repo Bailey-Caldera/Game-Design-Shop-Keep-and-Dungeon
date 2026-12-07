@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 8993169571422761232}
   - component: {fileID: 2571737445897096076}
   - component: {fileID: 6613377616232090750}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Locker_01
   m_TagString: Untagged
   m_Icon: {fileID: 0}

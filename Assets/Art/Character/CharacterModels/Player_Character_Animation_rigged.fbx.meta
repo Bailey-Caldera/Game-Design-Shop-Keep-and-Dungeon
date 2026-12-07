@@ -3,7 +3,37 @@ guid: c835c5e7746956d47a26811856a49e31
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Clay Soil
+    second: {fileID: 2100000, guid: 839fc500d17262a4ba965947ab1b3911, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Espresso
+    second: {fileID: 2100000, guid: 123d004d5d5ed2e46ae51151f54e8dbb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pacific Blue
+    second: {fileID: 2100000, guid: 27f2c4e6dda6bd3488b8859b7f6d98d7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pine Blue
+    second: {fileID: 2100000, guid: cb138d532ad51af409ceaf6d6bd426f5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Skin
+    second: {fileID: 2100000, guid: 371ee21805569254182d752a0c823748, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stormy Teal
+    second: {fileID: 2100000, guid: 301d82459feb58c4a8c33efd681b8c00, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

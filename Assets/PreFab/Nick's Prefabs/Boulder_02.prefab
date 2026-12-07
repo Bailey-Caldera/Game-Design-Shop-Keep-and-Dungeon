@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 8209451728212797080}
   - component: {fileID: 5746752340756316794}
   - component: {fileID: 8446669200257090363}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Boulder_02
   m_TagString: Untagged
   m_Icon: {fileID: 0}

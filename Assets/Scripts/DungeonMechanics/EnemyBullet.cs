@@ -17,7 +17,6 @@ public class EnemyBullet : MonoBehaviour
     private void OnTriggerEnter2D (Collider2D collision)
     {
 
-       // Debug.Log( gameObject.name + "I am hitting" + collision.gameObject.name); // Testing purposes
 
         // Checking if bullet hit player
         if (collision.CompareTag("Player"))
@@ -32,9 +31,8 @@ public class EnemyBullet : MonoBehaviour
             // Destroying bullet prefab
             Destroy(gameObject);
         }
-        else if (collision.CompareTag("Obstacles")) // Cheking if bullet hit wall
+        else if (collision.gameObject.layer == LayerMask.NameToLayer("Obstacles") || collision.gameObject.layer == LayerMask.NameToLayer("Walls")) // Checking if bullet hit wall
         {
-            //Debug.Log("Bullet is hitting wall");
             // Destroy bullet
             Destroy(gameObject);
         }

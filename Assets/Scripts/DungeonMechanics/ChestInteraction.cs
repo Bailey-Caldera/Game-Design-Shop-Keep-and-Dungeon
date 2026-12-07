@@ -13,6 +13,10 @@ public class ChestInteraction : MonoBehaviour
     // Array of possible items to spawn in chest add items in inspector
     [SerializeField] private Item[] possibleItems;
 
+    private AudioSource audioSource;
+
+    [SerializeField] AudioClip openingChest;
+
     // Animator for chest interaction animation
     private Animator animator;
 
@@ -71,6 +75,8 @@ public class ChestInteraction : MonoBehaviour
 
         // Grab animator componenet from child
         animator = transform.parent.GetComponentInChildren<Animator>();
+
+        audioSource = GetComponent<AudioSource>();
     }
 
     // Update is called once per frame
@@ -79,17 +85,16 @@ public class ChestInteraction : MonoBehaviour
         // If E was pressed and player was within range of trigger and chest is not already open
       if (interactAction.WasPerformedThisFrame() && playerInRange && notOpened)
         {
-           //Debug.Log("Player Opened Chest"); // For testing purposes
 
            int sizeOfItemList = possibleItems.Length;
 
            if (sizeOfItemList <= 0)
             {
 
-                Debug.Log("Chest contained no item ERROR!!!");// If this message is recieved I need to assign items to possible item array in terminal
-
                 return;
             }
+
+            audioSource.PlayOneShot(openingChest);
 
             // Play chest animation
             animator.SetTrigger("OpenChest");

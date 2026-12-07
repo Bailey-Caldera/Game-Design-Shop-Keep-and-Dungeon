@@ -13,6 +13,7 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private Transform characterModel;
     [SerializeField] private GameObject rifle;
 
+
     //Initializing variables inputActions variable to access the InputActionAsset in the Unity Editor
     public InputActionAsset inputActions;
 
@@ -94,8 +95,6 @@ public class PlayerMovement : MonoBehaviour
         // Getting the Rigidbody2D component attached to the player object
         rb = GetComponent<Rigidbody2D>();
 
-        // Getting animator from child component
-       // animator = GetComponentInChildren<Animator>();
     }
 
     private void Update()
@@ -108,6 +107,7 @@ public class PlayerMovement : MonoBehaviour
        attacking();
        toggleInventory();
        equipWeapon();
+       checkMovementSpeed();
     }
     
     private void FixedUpdate()
@@ -116,8 +116,6 @@ public class PlayerMovement : MonoBehaviour
         Move();
         Aiming();
         CloseGame(); // remove later
-        //sprinting();
-        //walking();
 
     }
 
@@ -184,11 +182,6 @@ public class PlayerMovement : MonoBehaviour
 
         characterModel.rotation = Quaternion.Euler(0f,90f - playerRotation,0f);
 
-        //rb.MoveRotation(playerRotation);
-        //Testing purposes to verify angle is being calculated correctly
-        //Debug.Log("Player Rotation: " + playerRotation);
-        // Setting the PlayerDirection parameter in the Animator to the calculated player rotation angle
-        //animator.SetFloat("PlayerDirection", playerRotation);
     }
 
     private void walking() 
@@ -196,10 +189,8 @@ public class PlayerMovement : MonoBehaviour
 
         if(moveInput.x != 0 || moveInput.y != 0)
         {
-            // Set walking bool to false
             animator.SetBool("isRunning", false);
-            // Ensuring if statement is getting reached
-            //Debug.Log("Player is walking");
+
             rb.MovePosition(rb.position + moveInput * walkSpeed * Time.fixedDeltaTime);
             animator.SetBool("isWalking", true);
         }
@@ -220,24 +211,20 @@ public class PlayerMovement : MonoBehaviour
         {
             // Set walking bool to false
             animator.SetBool("isWalking", false);
-            // Ensuring if statement is getting reached
-            //Debug.Log("Player is sprinting");
             rb.MovePosition(rb.position + moveInput * sprintInput * sprintSpeed * Time.fixedDeltaTime);
             animator.SetBool("isRunning", true);
         }
         else
         {
-            // Ensuring else statement is getting reached
-            //Debug.Log("Player is not sprinting");
+
             animator.SetBool("isRunning", false);
         }
     }
 
     private void attacking()
     {
-        //Debug.Log("Mouse button value return " + shoot.ReadValue<float>()); // Testing purposed only
 
-        // Check if Inventory menu open (Or possibly pause) then freeze shooting
+        // If inventory open do not allow shooting
         if (Time.timeScale == 0f)
         {
             return;
@@ -301,6 +288,26 @@ public class PlayerMovement : MonoBehaviour
         {
             playerAiming = false;
             animator.SetBool("isAiming", false);
+        }
+    }
+
+    private void checkMovementSpeed()
+    {
+        
+        if (isRifleEquipped && !isAiming.IsPressed())
+        {
+            walkSpeed = 1.5f;
+            sprintSpeed = 2f;
+        }
+        else if (isRifleEquipped && isAiming.IsPressed())
+        {
+            walkSpeed = 1f;
+            sprintSpeed = 1.5f;
+        }
+        else
+        {
+            walkSpeed = 2f;
+            sprintSpeed = 4f;
         }
     }
 }

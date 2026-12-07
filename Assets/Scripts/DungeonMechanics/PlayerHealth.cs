@@ -8,6 +8,10 @@ public class PlayerHealth : MonoBehaviour
 
     [SerializeField] private HealthBarUI healthBar;
 
+    private AudioSource audioSource;
+
+    [SerializeField] AudioClip hurt;
+
     private PlayerMovement playerMovement;
 
     public float health; // Keep track of player health
@@ -30,6 +34,8 @@ public class PlayerHealth : MonoBehaviour
         playerMovement = GetComponent<PlayerMovement>();
 
         rb = GetComponent<Rigidbody2D>();
+
+        audioSource = GetComponent<AudioSource>();
     }
 
 // When enemy script calls this function it passes in how much damage to deal to the player
@@ -38,11 +44,12 @@ public void TakeDamage(float amount)
 
         if (isDead) return; 
         
+        audioSource.PlayOneShot(hurt);
+
         health -= amount;
 
         healthBar.SetHealth(health);
 
-        //Debug.Log("Health is " + health); // Testing health is getting lower
 
         if (health <= 0 && !isDead)
         {

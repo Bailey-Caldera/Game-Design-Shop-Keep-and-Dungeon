@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 4253970794541994907}
   - component: {fileID: 8193685218144282699}
   - component: {fileID: 5638482705768246130}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Big_Boulder_01
   m_TagString: Untagged
   m_Icon: {fileID: 0}

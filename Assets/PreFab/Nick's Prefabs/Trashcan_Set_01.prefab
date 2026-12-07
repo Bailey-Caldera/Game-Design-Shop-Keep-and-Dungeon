@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 5769941377483043027}
   - component: {fileID: 1014954724939191862}
   - component: {fileID: 2618653355492609515}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Trashcan_Set_01
   m_TagString: Untagged
   m_Icon: {fileID: 0}

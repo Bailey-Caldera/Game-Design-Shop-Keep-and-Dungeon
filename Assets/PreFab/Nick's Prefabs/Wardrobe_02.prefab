@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 5101166419912699554}
   - component: {fileID: 5845993135616049756}
   - component: {fileID: 2216083462924159087}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wardrobe_02
   m_TagString: Untagged
   m_Icon: {fileID: 0}
