@@ -8,6 +8,8 @@ public class DepthSorting : MonoBehaviour
 
     int obstaclesLayer;
 
+    int wallsLayer;
+
     private Vector2 closestPoint; 
 
 
@@ -15,13 +17,13 @@ public class DepthSorting : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        //characterModel = GameObject.Find("Player_Character_Animation_rigged");
         obstaclesLayer = LayerMask.NameToLayer("Obstacles");
+        wallsLayer = LayerMask.NameToLayer("Walls");
     }
 
     void OnTriggerStay2D(Collider2D collision)
     {
-        if (collision.gameObject.layer == obstaclesLayer)
+        if (collision.gameObject.layer == obstaclesLayer || collision.gameObject.layer == wallsLayer)
         {
 
             closestPoint = collision.ClosestPoint(characterModel.transform.position);

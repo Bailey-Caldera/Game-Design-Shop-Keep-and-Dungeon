@@ -30,7 +30,7 @@ public class LaserSight : MonoBehaviour
 
         laserLine.SetPosition(0, transform.position);
 
-        objectDetected = Physics2D.Raycast(transform.position, direction.AimDirection.normalized, 8f, ~LayerMask.GetMask("EnemyBullet", "Player", "DepthDetection"));
+        objectDetected = Physics2D.Raycast(transform.position, direction.AimDirection.normalized, 8f, ~LayerMask.GetMask("EnemyBullet", "Player", "DepthDetection", "WallDetection"));
 
         if (objectDetected.collider)
         {
