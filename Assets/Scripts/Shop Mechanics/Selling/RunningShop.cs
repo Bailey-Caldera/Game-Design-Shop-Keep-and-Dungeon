@@ -33,7 +33,7 @@ public class RunningShop : MonoBehaviour
         sellingItem = GetComponent<SellingItems>();
 
         timer = UnityEngine.Random.Range(minTime, maxTime);
-        remainingCustomerSpawn = GetRemainingConsumer();
+        GetRemainingConsumer();
     }
 
     private void OnEnable()
@@ -82,13 +82,13 @@ public class RunningShop : MonoBehaviour
         timerRunning = true;
     }
 
-    private int GetRemainingConsumer()
+    public void GetRemainingConsumer()
     {
         // Get combine shelf inventory and remove null values
         Item[] possibleItems = shelf1.inventoryItems.Concat(shelf2.inventoryItems).ToArray();
         Item[] cleanPossibleItems = possibleItems.Where(x => x != null).ToArray();
 
-        return cleanPossibleItems.Length;
+        remainingCustomerSpawn = cleanPossibleItems.Length;
     }
 
     private void UpdateRemainingConsumer()

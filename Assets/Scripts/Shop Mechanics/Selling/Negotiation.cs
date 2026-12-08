@@ -1,8 +1,6 @@
-using System.Linq;
 using UnityEngine;
-using UnityEngine.UI;
 using TMPro;
-using Unity.VisualScripting;
+using System.Collections.Generic;
 
 public class Negotiation : MonoBehaviour
 {
@@ -19,24 +17,32 @@ public class Negotiation : MonoBehaviour
     private int removeShelfNumber = 0;
     private int removeIndex = 0;
 
+    // Item
+    private Item choosenItem;
+
     public static event System.Action<int, int> OnRemoveItem;
+
+    private void Awake()
+    {
+        Item choosenItem = GetItem();
+    }
 
     // Tries to sell item with given chances
     public void AttemptSell()
     {
-        Item choosenItem = GetItem();
+        Debug.Log("Attemp sell run before if null");
+        Debug.Log($"Chosen Item: {choosenItem}");
         if (choosenItem == null)
             return;
-
         // Get player input price and attempt selling it
         int itemBasePrice = choosenItem.priceValue;
         string playerInput = playerSellPrice.text;
-        if (int.TryParse(playerInput, out int result))
+        if (int.TryParse(playerInput, out int result)) // Success
         {
             sellingItem.SellItem(itemBasePrice, result);
             RemoveItem(removeShelfNumber, removeIndex);
         }
-        else
+        else // fail
         {
             sellingItem.SellItem(itemBasePrice, itemBasePrice);
         }
@@ -44,54 +50,45 @@ public class Negotiation : MonoBehaviour
 
     private Item GetItem()
     {
-        // Get combine shelf inventory and remove null values
-        Item[] possibleItems = shelf1.inventoryItems.Concat(shelf2.inventoryItems).ToArray();
-        Item[] cleanPossibleItems = possibleItems.Where(x  => x != null).ToArray();
+        // Get combine shelf inventory
+        var possibleItem = new List<(Item item, int shelfNum, int index)>();
 
-        // check if the shelf aren't empty
-        int choosenIndex = 0;
-        if (cleanPossibleItems.Length > 0)
+        // Filter shelf 1 for non null values
+        for (int i=0; i < shelf1.inventoryItems.Length; i++)
         {
-            choosenIndex = Random.Range(0, cleanPossibleItems.Length);
-            
-            // store info to remove item
-            for(int i=0; i<possibleItems.Length; i++)
-            {
-                if (possibleItems[i].itemID == null)
-                    continue;
-
-                if (possibleItems[i].itemID == cleanPossibleItems[choosenIndex].itemID)
-                {
-                    removeIndex = i;
-                    break;
-                }
-            }
-
-            if (removeIndex <= (possibleItems.Length/2)-1)
-            {
-                removeShelfNumber = 1;
-            }
-            else
-            {
-                removeShelfNumber = 2;
-                removeIndex -= (possibleItems.Length / 2) - 1;
-            }
+            if (shelf1.inventoryItems[i] != null && shelf1.inventoryItems[i].itemID != null)
+                possibleItem.Add((shelf1.inventoryItems[i], 1, i));
         }
-        else
+
+        // Filter shelf 2 for non null values
+        for (int i = 0; i < shelf2.inventoryItems.Length; i++)
+        {
+            if (shelf2.inventoryItems[i] != null && shelf2.inventoryItems[i].itemID != null)
+                possibleItem.Add((shelf2.inventoryItems[i], 2, i));
+        }
+
+        // If both shelf is empty then return null
+        if (possibleItem.Count == 0)
             return null;
 
-        return cleanPossibleItems[choosenIndex];
+        // pick a random item on shelf
+        int chosenIndex = Random.Range(0, possibleItem.Count);
+        var chosenItem = possibleItem[chosenIndex];
+
+        // remove item from shelf
+        removeShelfNumber = chosenItem.shelfNum;
+        removeIndex = chosenItem.index;
+
+        return chosenItem.item;
+    }
+
+    public void RunGetItem()
+    {
+        choosenItem = GetItem();
     }
 
     private void RemoveItem(int shelf, int index)
     {
-        if (shelf == 1)
-        {
-            OnRemoveItem?.Invoke(shelf, index);
-        }
-        else if (shelf == 2)
-        {
-            shelf1.inventoryItems[index] = null;
-        }
+        OnRemoveItem?.Invoke(shelf, index);
     }
 }

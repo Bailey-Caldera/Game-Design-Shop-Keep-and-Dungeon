@@ -15,6 +15,9 @@ public class ShopTextInfo : MonoBehaviour
     [SerializeField]
     private TMP_Text actionText;
 
+    [SerializeField]
+    private TMP_Text debtText;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -24,10 +27,17 @@ public class ShopTextInfo : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        moneyText.text = shopStats.money.ToString();
+        int shopMoney = shopStats.GetMoney();
+        moneyText.text = $"$ {shopMoney}";
 
-        timeText.text = $"Day: {shopStats.currentDay} / {shopStats.lastDay}";
+        int shopDay = shopStats.GetCurrentDay();
+        int shopLastDay = shopStats.GetLastDay();
+        timeText.text = $"Day: {shopDay} / {shopLastDay}";
 
-        actionText.text = $"Actions: {shopStats.currentActionAmount}";
+        int shopCurrentAction = shopStats.GetCurrentAction();
+        actionText.text = $"Actions: {shopCurrentAction}";
+
+        int shopDebt = shopStats.GetDebt();
+        debtText.text = $"Debt: {shopDebt}";
     }
 }

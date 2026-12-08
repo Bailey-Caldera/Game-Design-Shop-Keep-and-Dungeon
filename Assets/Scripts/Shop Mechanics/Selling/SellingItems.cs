@@ -42,12 +42,13 @@ public class SellingItems : MonoBehaviour
         currentSellingAttempt -= 1;
         
         int npcLimit = SetNPCPurchasingLimit(basePrice);
-
+        Debug.Log("Selling item funct is running before if");
         // Sucessfully sell item is added to money in shopStat
         if (sellingPrice <= npcLimit)
         {
             shopStat.AddMoney(sellingPrice);
             OnTransactionComplete?.Invoke();
+            Debug.Log("Selling item success work");
             return;
         }
         else
