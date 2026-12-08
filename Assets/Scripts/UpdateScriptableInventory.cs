@@ -38,6 +38,7 @@ public class UpdateScriptableInventory : MonoBehaviour
         UpdateInventory();
     }
 
+    
     private void UpdateInventory()
     {
         for (int i = 0; i < inventoryGrid.transform.childCount; i++)
@@ -52,12 +53,12 @@ public class UpdateScriptableInventory : MonoBehaviour
 
     private void RemoveItem(int id, int index)
     {
+        // Ensure the right inventory remove the item
         if (inventoryID != id)
             return;
 
         Transform slot = inventoryGrid.transform.GetChild(index);
         UISlotHandler slotHandler = slot.GetComponent<UISlotHandler>();
-
         slotHandler.item = null;
     }
 

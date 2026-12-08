@@ -20,7 +20,6 @@ public class DefaultUI : MonoBehaviour
         if (shopMode.activeShopMode == true)
             return;
         
-        Debug.Log("Closed Object");
         canvasObject[0].gameObject.SetActive(false);
         canvasObject[1].gameObject.SetActive(false);
         canvasObject[2].gameObject.SetActive(false);

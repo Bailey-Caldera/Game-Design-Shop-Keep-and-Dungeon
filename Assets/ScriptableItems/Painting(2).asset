@@ -15,3 +15,4 @@ MonoBehaviour:
   itemID: painting
   itemImg: {fileID: -42588091782759988, guid: 334af44d5ac16d243a969fc7e30f9aae, type: 3}
   itemAmt: 1
+  priceValue: 100
