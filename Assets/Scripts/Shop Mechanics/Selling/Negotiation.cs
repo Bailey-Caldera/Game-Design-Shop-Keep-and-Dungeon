@@ -26,8 +26,8 @@ public class Negotiation : MonoBehaviour
 
     private void OnEnable()
     {
-        Item choosenItem = GetItem();
-
+        choosenItem = GetItem();
+        Debug.Log($"Chosen Item {choosenItem}");
         if (choosenItem != null)
             OnItemPrice?.Invoke(choosenItem.priceValue);
     }
@@ -35,7 +35,7 @@ public class Negotiation : MonoBehaviour
     // Tries to sell item with given chances
     public void AttemptSell()
     {
-        Debug.Log($"Chosen Item {choosenItem}");
+        
         if (choosenItem == null)
             return;
 

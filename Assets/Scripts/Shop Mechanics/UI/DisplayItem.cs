@@ -1,6 +1,3 @@
-using Microsoft.Unity.VisualStudio.Editor;
-using System.Linq;
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class DisplayItem : MonoBehaviour
