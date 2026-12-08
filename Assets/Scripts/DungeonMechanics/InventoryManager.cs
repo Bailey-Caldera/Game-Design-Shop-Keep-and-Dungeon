@@ -62,9 +62,6 @@ public class InventoryManager : MonoBehaviour
                 return;
             }
         }
-
-        // if no empty slot is found then inventory is full (Possibly we can make inventory infinite)
-        Debug.Log("Inventory is full!");
     }
 
     public void ConfigureInventory()

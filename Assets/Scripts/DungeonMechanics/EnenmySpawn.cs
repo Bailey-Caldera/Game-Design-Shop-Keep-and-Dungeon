@@ -8,7 +8,6 @@ public class EnenmySpawn : MonoBehaviour
     // Array of transform different spawn locations
     [SerializeField] private Transform[] spawnLocations;
 
-    // Place enemy prefab in inspector
     [SerializeField] public GameObject enemyPrefab;
 
     // Getting the time that the player entered the dungeon
@@ -20,13 +19,11 @@ public class EnenmySpawn : MonoBehaviour
     // Variable to store total amount of enemies so far
     private int totalEnemies;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         dungeonStartTime = Time.time;
     }
 
-    // Update is called once per frame
     void Update()
     {
 
@@ -49,27 +46,27 @@ public class EnenmySpawn : MonoBehaviour
 
         if (time < 60f)
         {
-            // first time interval spawn amount, 4 enemies
+            // first time interval spawn amount, 5 enemies
             maxAmount = 5;
         }
         else if (time < 120f)
         {
-            // Second time interval spawn amount, 8 enemies
+            // Second time interval spawn amount, 10 enemies
             maxAmount = 10;
         }
         else if (time < 180f)
         {
-            // Third time interval spawn amount, 12 enemies
+            // Third time interval spawn amount, 15 enemies
             maxAmount = 15;           
         }
         else if (time < 240f)
         {
-            // Fourth time interval spawn amount, 16 enemies
+            // Fourth time interval spawn amount, 20 enemies
             maxAmount = 20;
         }
         else
         {
-            // Absolute max amount of enemies spawning, 20 enemies
+            // Absolute max amount of enemies spawning, 30 enemies
             maxAmount = 30;
         }   
     }

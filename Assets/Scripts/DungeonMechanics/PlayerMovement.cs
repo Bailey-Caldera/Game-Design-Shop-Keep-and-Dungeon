@@ -17,9 +17,6 @@ public class PlayerMovement : MonoBehaviour
     //Initializing variables inputActions variable to access the InputActionAsset in the Unity Editor
     public InputActionAsset inputActions;
 
-    //Intialize animator variable to access the Animator component attached to the player object
-    //private Animator animator;
-
     // Declaring variables to store the actions for movement and mouse input
     private InputAction moveAction;
     private InputAction mouseAction;
@@ -29,7 +26,7 @@ public class PlayerMovement : MonoBehaviour
     private InputAction isAiming;
     private InputAction equipRifle;
 
-    private InputAction quitAction; // remove later
+    private InputAction quitAction; // remove later!!!!!!!!!!!!!!!!
 
     // Declaring variables to store the vector values for movement and mouse input
     private Vector2 moveInput;
@@ -37,9 +34,8 @@ public class PlayerMovement : MonoBehaviour
     private float sprintInput;
     private Vector2 attackInput;
 
-    private float quitInput; // Remove later
+    private float quitInput; // Remove later!!!!!!!!!!!!!
 
-    //Creating variables to store rigidbody
     private Rigidbody2D rb;
 
     // Creating a vector to store the mouse position in world space
@@ -58,8 +54,6 @@ public class PlayerMovement : MonoBehaviour
     public float walkSpeed = 2f;
     public float mouseSensitivity = 1f;
     public float sprintSpeed = 4f;
-    // Creating a boolean variable to check if the player is walking
-   // bool isWalking = false;
 
    private bool isRifleEquipped = false;
 
@@ -92,7 +86,6 @@ public class PlayerMovement : MonoBehaviour
         isAiming = InputSystem.actions.FindAction("Aiming");
 
 
-        // Getting the Rigidbody2D component attached to the player object
         rb = GetComponent<Rigidbody2D>();
 
     }
@@ -149,14 +142,10 @@ public class PlayerMovement : MonoBehaviour
 
         else if ((moveInput.x != 0 || moveInput.y != 0) && sprintInput == 0)
         {
-            //Ensuring if statement being reached
-           // Debug.Log("Entering walkstate");
             walking();
         }
         else if ((moveInput.x != 0 || moveInput.y != 0) && sprintInput > 0)
         {
-            // Ensuring if statement being reached
-           // Debug.Log("Entering run state");
             sprinting();
         }
     }
@@ -203,9 +192,6 @@ public class PlayerMovement : MonoBehaviour
 
     private void sprinting()
     {
-
-        // Testing seeing what sprintInput returns
-        //Debug.Log("Sprint Input: " + sprintInput);
         
         if (sprintInput > 0)
         {
@@ -246,7 +232,7 @@ public class PlayerMovement : MonoBehaviour
     private void toggleInventory()
     {
         
-        // Open inventory when I is pressed
+        // Open inventory when Tab is pressed
         if (inventory.WasPressedThisFrame())
         {
 

@@ -43,7 +43,6 @@ public class EnemyHealth : MonoBehaviour
     }
 
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
 
@@ -60,7 +59,6 @@ public class EnemyHealth : MonoBehaviour
 
         health -= amount;
 
-        Debug.Log("Enemies Health is " + health);
         
         if (health <= 0 && !isDead)
         {

@@ -16,7 +16,7 @@ public class PlayerHealth : MonoBehaviour
 
     public float health; // Keep track of player health
 
-    public float maxHealth = 100f; // Players max Health
+    public float maxHealth = 100f;
 
     Animator animator;
 
@@ -24,7 +24,6 @@ public class PlayerHealth : MonoBehaviour
 
     bool isDead = false;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         healthBar.SetMaxHealth(maxHealth);
@@ -71,13 +70,13 @@ public void TakeDamage(float amount)
     }
 
   
-
+    // Destroy Player gameObject Once player is dead
     private IEnumerator PlayerDeath ()
     {   
        
         yield return new WaitForSeconds(waitForPlayerDeath);
 
-        Destroy(gameObject); // Destroy Player object once dead
+        Destroy(gameObject);
 
     }
 }

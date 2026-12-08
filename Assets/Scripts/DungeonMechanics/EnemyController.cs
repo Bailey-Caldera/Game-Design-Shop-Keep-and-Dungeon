@@ -5,12 +5,10 @@ using static EnemyAttack;
 public class EnemyController : MonoBehaviour
 {
 
-    // Creating a reference to the AIPath component
     private AIPath aiPath;
 
     private AIDestinationSetter AIDestination;
 
-    // Creating a reference to the Animator component
     [SerializeField] private Animator animator;
 
     [SerializeField] private GameObject EnemyCharacterModel;
@@ -18,7 +16,6 @@ public class EnemyController : MonoBehaviour
     // Creating an object of the class EnemyAttack to access the Attack() method
     private EnemyAttack enemyAttack;
 
-    // Getting a reference to the player object in the scene
     [SerializeField] private Transform playerTransform;
 
     Rigidbody2D rb;
@@ -45,7 +42,6 @@ public class EnemyController : MonoBehaviour
     // Vector2 to store the current velocity of the enemy
     Vector2 currentVelocity;
 
-    // Creating a variable to store the attack range of the enemy
     public float attackRange = 1.5f;
 
 

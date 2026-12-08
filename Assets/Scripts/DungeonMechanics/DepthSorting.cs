@@ -14,15 +14,16 @@ public class DepthSorting : MonoBehaviour
 
 
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         obstaclesLayer = LayerMask.NameToLayer("Obstacles");
         wallsLayer = LayerMask.NameToLayer("Walls");
     }
 
+    // Change Z axis value from -0.8 and 2 to determine if player is in front of obstacle or behind
     void OnTriggerStay2D(Collider2D collision)
     {
+
         if (collision.gameObject.layer == obstaclesLayer || collision.gameObject.layer == wallsLayer)
         {
 
@@ -38,6 +39,7 @@ public class DepthSorting : MonoBehaviour
             }
             else if (characterModel.transform.position.y > closestPoint.y)
             {
+
                 characterModel.transform.localPosition = new Vector3(characterModel.transform.localPosition.x, characterModel.transform.localPosition.y, 2f);
             }
         }

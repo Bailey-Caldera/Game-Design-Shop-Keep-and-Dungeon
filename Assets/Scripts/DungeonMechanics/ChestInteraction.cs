@@ -17,32 +17,26 @@ public class ChestInteraction : MonoBehaviour
 
     [SerializeField] AudioClip openingChest;
 
-    // Animator for chest interaction animation
     private Animator animator;
 
-    // Creating a reference object to the ChestSpawner Script
     ChestSpawner chestSpawner;
 
-    // Declaring variable to find inventory manager object
     private InventoryManager inventoryManager;
 
-    // used for determining if player is in range
     private bool playerInRange;
-    // variabel used to store Input Action for interact
     private InputAction interactAction;
-    // bool to determine if chest can be opened
     private bool notOpened = true;
 
     // On trigger method to detect when player trigger enters chest trigger
     private void OnTriggerEnter2D(Collider2D collision)
     {
 
-        // Check that the collision is the Player tag
+        // Check that collision is the player
         if (collision.CompareTag("Player"))
         {
             Debug.Log("Player entered radius of chest");   // Testing purposes
 
-            // If tag is player then set bool to true
+            // If tag is player then can open chest
             playerInRange = true;
 
         }
@@ -56,7 +50,7 @@ public class ChestInteraction : MonoBehaviour
         {
             Debug.Log("Player exited radius of chest"); // Testing purposes
 
-            // If player tag is no longer in chest trigger radius then set bool false
+            // If player tag is no longer in chest range cannot open
             playerInRange = false;   
         }
     }
@@ -67,19 +61,15 @@ public class ChestInteraction : MonoBehaviour
     {
         interactAction = InputSystem.actions.FindAction("Interact");
 
-        // Finding the object with the script InventoryManager
         inventoryManager = FindAnyObjectByType<InventoryManager>();
 
-        // Finding the object in the scene with the script ChestSpawner
         chestSpawner = FindAnyObjectByType<ChestSpawner>();
 
-        // Grab animator componenet from child
         animator = transform.parent.GetComponentInChildren<Animator>();
 
         audioSource = GetComponent<AudioSource>();
     }
 
-    // Update is called once per frame
     void Update()
     {
         // If E was pressed and player was within range of trigger and chest is not already open
@@ -96,7 +86,6 @@ public class ChestInteraction : MonoBehaviour
 
             audioSource.PlayOneShot(openingChest);
 
-            // Play chest animation
             animator.SetTrigger("OpenChest");
 
             StartCoroutine(chestOpening());
@@ -128,7 +117,6 @@ public class ChestInteraction : MonoBehaviour
         // Call chestsCollected method from ChestSpawner object to reduce the amount of chests left to open
         chestSpawner.chestsCollected();
 
-        // Destroy chest PERSONAL NOTE: WHEN ANIMATION IS IMPLEMENTED I NEED TO MAKE SURE IT PLAYS BEFORE DESTRUCTION
         Destroy(transform.parent.gameObject);
     }
 

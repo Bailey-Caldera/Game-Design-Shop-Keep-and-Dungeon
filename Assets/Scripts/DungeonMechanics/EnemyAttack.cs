@@ -4,7 +4,6 @@ using static PlayerHealth;
 public class EnemyAttack : MonoBehaviour
 {
 
-    //Creating a reference to the prefab of the bullet to be instantiated when the enemy attacks
     [SerializeField] private GameObject bulletPrefab;
 
     [SerializeField] private Transform bulletSpawnPoint;
@@ -17,20 +16,12 @@ public class EnemyAttack : MonoBehaviour
 
     [SerializeField] private AudioClip GunShot;
 
-    // Creating a variable to store the damage value of the enemy attack
+    
     private float damage = 5f;
 
-    // Creating a variable to store an attack cooldown to prevent the enemy from attacking too frequently
     private float attackCooldown = 1f;
 
     private float enemyHitCooldown = 0f;
-
-  
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    private void Start()
-    {
-        
-    }
 
     private void Awake()
     {
@@ -43,7 +34,6 @@ public class EnemyAttack : MonoBehaviour
         playerTransform = player.transform;
     }
 
-    // Update is called once per frame
     private void FixedUpdate()
     {
         attackCooldown -= Time.deltaTime;
