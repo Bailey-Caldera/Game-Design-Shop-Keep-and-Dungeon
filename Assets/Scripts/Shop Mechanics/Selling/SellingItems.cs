@@ -8,6 +8,7 @@ public class SellingItems : MonoBehaviour
 
     public int maxSellingAttempt = 2;
     private int currentSellingAttempt;
+    private int npcLimit;
 
     public static event Action OnTransactionComplete;
     public static event Action OnFailedTransaction;
@@ -29,32 +30,37 @@ public class SellingItems : MonoBehaviour
         OnTransactionComplete -= ResetAttempts;
     }
 
-    public void SellItem(int basePrice, int sellingPrice)
+    public bool SellItem(int basePrice, int sellingPrice)
     {
+        Debug.Log("working");
         // Return when players has no more attempts
-        if (currentSellingAttempt < 0)
+        if (currentSellingAttempt <= 0)
         {
             Debug.Log("No more attemts");
             OnTransactionComplete?.Invoke();
-            return;
+            return false;
         }
 
+        if (currentSellingAttempt == maxSellingAttempt)
+            npcLimit = SetNPCPurchasingLimit(basePrice);
+
         currentSellingAttempt -= 1;
-        
-        int npcLimit = SetNPCPurchasingLimit(basePrice);
-        Debug.Log("Selling item funct is running before if");
+
+        Debug.Log("never got a chance");
         // Sucessfully sell item is added to money in shopStat
         if (sellingPrice <= npcLimit)
         {
+            Debug.Log("Sucess");
             shopStat.AddMoney(sellingPrice);
             OnTransactionComplete?.Invoke();
-            Debug.Log("Selling item success work");
-            return;
+            return true;
         }
         else
         {
+            Debug.Log("failed");
             OnFailedTransaction?.Invoke();
             Debug.Log("failed transaction");
+            return false;
         }
     }
 
@@ -70,7 +76,7 @@ public class SellingItems : MonoBehaviour
         if (currentSellingAttempt != maxSellingAttempt)
             return basePrice;
 
-        int npcMaxPurchaseLimit = Mathf.RoundToInt(basePrice * (UnityEngine.Random.Range(10, 51) / 100 + 1));
-        return npcMaxPurchaseLimit;
+        float multiplyer = (UnityEngine.Random.Range(10, 51) / 100f + 1f);
+        return Mathf.RoundToInt(basePrice * multiplyer);
     }
 }

@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class ActivateNegotiation : MonoBehaviour
 {
+
     private void OnEnable()
     {
         RunningShop.OnNPCBuying += TurnOn;

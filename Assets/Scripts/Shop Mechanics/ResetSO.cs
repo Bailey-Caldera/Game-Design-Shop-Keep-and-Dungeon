@@ -17,7 +17,7 @@ public class ResetSO : MonoBehaviour
     {
         shopStatInfo.money = 0;
         shopStatInfo.currentAction = shopStatInfo.maxAction;
-        shopStatInfo.currentDay = shopStatInfo.maxDay;
+        shopStatInfo.currentDay = 1;
 
         int playerInvLength = playerInventory.inventoryItems.Length;
         Array.Clear(playerInventory.inventoryItems, 0, playerInvLength);
