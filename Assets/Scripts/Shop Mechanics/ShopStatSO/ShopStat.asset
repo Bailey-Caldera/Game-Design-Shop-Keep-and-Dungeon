@@ -17,3 +17,4 @@ MonoBehaviour:
   currentAction: 4
   maxDay: 3
   currentDay: 1
+  debt: 5000

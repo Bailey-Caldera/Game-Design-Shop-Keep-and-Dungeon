@@ -15,4 +15,4 @@ MonoBehaviour:
   itemID: perfume
   itemImg: {fileID: -8331906125874655919, guid: 334af44d5ac16d243a969fc7e30f9aae, type: 3}
   itemAmt: 1
-  priceValue: 100
+  priceValue: 175

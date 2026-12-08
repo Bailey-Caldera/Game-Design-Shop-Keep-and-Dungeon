@@ -1,4 +1,5 @@
 using UnityEngine;
+using System;
 using TMPro;
 using System.Collections.Generic;
 
@@ -20,31 +21,35 @@ public class Negotiation : MonoBehaviour
     // Item
     private Item choosenItem;
 
-    public static event System.Action<int, int> OnRemoveItem;
+    public static event Action<int, int> OnRemoveItem;
+    public static event Action<int> OnItemPrice;
 
-    private void Awake()
+    private void OnEnable()
     {
-        Item choosenItem = GetItem();
+        choosenItem = GetItem();
+        Debug.Log($"Chosen Item {choosenItem}");
+        if (choosenItem != null)
+            OnItemPrice?.Invoke(choosenItem.priceValue);
     }
 
     // Tries to sell item with given chances
     public void AttemptSell()
     {
-        Debug.Log("Attemp sell run before if null");
-        Debug.Log($"Chosen Item: {choosenItem}");
+        
         if (choosenItem == null)
             return;
-        // Get player input price and attempt selling it
+
+        // Get player input price and base price
         int itemBasePrice = choosenItem.priceValue;
         string playerInput = playerSellPrice.text;
-        if (int.TryParse(playerInput, out int result)) // Success
+
+        // If player enter invalid input, it default to the base price
+        int playerPrice = int.TryParse(playerInput, out int result) ? result : itemBasePrice;
+
+        if (sellingItem.SellItem(itemBasePrice, playerPrice))
         {
-            sellingItem.SellItem(itemBasePrice, result);
             RemoveItem(removeShelfNumber, removeIndex);
-        }
-        else // fail
-        {
-            sellingItem.SellItem(itemBasePrice, itemBasePrice);
+            choosenItem = null;
         }
     }
 
@@ -72,7 +77,7 @@ public class Negotiation : MonoBehaviour
             return null;
 
         // pick a random item on shelf
-        int chosenIndex = Random.Range(0, possibleItem.Count);
+        int chosenIndex = UnityEngine.Random.Range(0, possibleItem.Count);
         var chosenItem = possibleItem[chosenIndex];
 
         // remove item from shelf
@@ -82,10 +87,6 @@ public class Negotiation : MonoBehaviour
         return chosenItem.item;
     }
 
-    public void RunGetItem()
-    {
-        choosenItem = GetItem();
-    }
 
     private void RemoveItem(int shelf, int index)
     {

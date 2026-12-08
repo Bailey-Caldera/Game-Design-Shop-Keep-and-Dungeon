@@ -6,6 +6,11 @@ public class DoorBehavior : MonoBehaviour
     [SerializeField]
     private GameObject inventory;
 
+    [SerializeField]
+    private ShopStats stats;
+    [SerializeField]
+    private int actionConsume = 3;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -14,10 +19,15 @@ public class DoorBehavior : MonoBehaviour
 
     public void MoveToScene()
     {
-       if (inventory.activeSelf == false)
+        int currentAction = stats.GetCurrentAction();
+
+        if (currentAction - actionConsume < 0)
+            return;
+
+        if (inventory.activeSelf == false)
         {
+            stats.UseAction(actionConsume);
             sceneChange.ChagneScene();
-            Debug.Log("It's working");
         }
     }
 

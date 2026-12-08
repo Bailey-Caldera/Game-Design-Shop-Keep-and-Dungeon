@@ -2,13 +2,6 @@ using UnityEngine;
 
 public class BuyingNPC : MonoBehaviour
 {
-    private SpriteRenderer spriteRenderer;
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        spriteRenderer = GetComponent<SpriteRenderer>();   
-    }
 
     private void OnEnable()
     {
@@ -24,11 +17,11 @@ public class BuyingNPC : MonoBehaviour
 
     private void TurnOnSprite()
     {
-        spriteRenderer.enabled = true;
+        transform.GetChild(0).gameObject.SetActive(true);
     }
 
     private void TurnOffSprite()
     {
-        spriteRenderer.enabled = false;
+        transform.GetChild(0).gameObject.SetActive(false);
     }
 }
