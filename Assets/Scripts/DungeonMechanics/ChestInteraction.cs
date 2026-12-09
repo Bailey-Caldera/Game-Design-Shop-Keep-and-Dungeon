@@ -34,9 +34,7 @@ public class ChestInteraction : MonoBehaviour
         // Check that collision is the player
         if (collision.CompareTag("Player"))
         {
-            Debug.Log("Player entered radius of chest");   // Testing purposes
 
-            // If tag is player then can open chest
             playerInRange = true;
 
         }
@@ -45,12 +43,9 @@ public class ChestInteraction : MonoBehaviour
     private void OnTriggerExit2D(Collider2D collision)
     {
 
-        // Check that player tag has left the chest trigger area
          if (collision.CompareTag("Player"))
         {
-            Debug.Log("Player exited radius of chest"); // Testing purposes
 
-            // If player tag is no longer in chest range cannot open
             playerInRange = false;   
         }
     }
@@ -96,7 +91,6 @@ public class ChestInteraction : MonoBehaviour
            // Call method within InventoryManager script to add the item to inventory
            inventoryManager.AddItem(possibleItems[chestItem]);
 
-           // Set not opened to false to avoid repeated opens
            notOpened = false;
 
         }  

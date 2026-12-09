@@ -8,10 +8,8 @@ public class ChestSpawner : MonoBehaviour
 
     [SerializeField] private Transform[] locations;
 
-    // Variable to store the max amount of chests that can be spawned at a time
     public int maxAmount;
 
-    // The current amount of chests that are unopened
     private int currentCount;
 
     // Bool to record if it is time to spawn new chests
@@ -26,7 +24,6 @@ public class ChestSpawner : MonoBehaviour
             maxAmount = currentCount =  locations.Length;
         }
 
-        // Array to store locations that have already been taken
         bool[] takenLocations = new bool[locations.Length];
     
         // Begin spawning chests in random locations
@@ -60,7 +57,6 @@ public class ChestSpawner : MonoBehaviour
 
         yield return new WaitForSeconds(5f);
 
-        // Increment currentCount and maxAmount to the size of locations array
         currentCount = maxAmount;
 
         // Call method to get random locations and start spawning

@@ -65,9 +65,7 @@ public void TakeDamage(float amount)
 
             rb.constraints = RigidbodyConstraints2D.FreezeAll;
 
-            animator.SetTrigger("Dead");
-
-            
+            animator.SetTrigger("Dead");  
 
            StartCoroutine(PlayerDeath());
 
@@ -84,8 +82,8 @@ public void TakeDamage(float amount)
 
         Destroy(gameObject);
 
-                   resetSO.ResetPlayerInventory();
-           SceneManager.LoadScene("Shop");
+        resetSO.ResetPlayerInventory();
+        SceneManager.LoadScene("Shop");
 
     }
 }

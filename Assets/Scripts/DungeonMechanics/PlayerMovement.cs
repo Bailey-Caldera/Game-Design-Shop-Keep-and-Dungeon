@@ -26,7 +26,6 @@ public class PlayerMovement : MonoBehaviour
     private InputAction isAiming;
     private InputAction equipRifle;
 
-    private InputAction quitAction; // remove later!!!!!!!!!!!!!!!!
 
     // Declaring variables to store the vector values for movement and mouse input
     private Vector2 moveInput;
@@ -34,7 +33,6 @@ public class PlayerMovement : MonoBehaviour
     private float sprintInput;
     private Vector2 attackInput;
 
-    private float quitInput; // Remove later!!!!!!!!!!!!!
 
     private Rigidbody2D rb;
 
@@ -74,7 +72,6 @@ public class PlayerMovement : MonoBehaviour
     private void Awake()
     {
 
-        quitAction = InputSystem.actions.FindAction("CloseGame"); // remove later
 
         // Finding the actions for movement and mouse input in the InputActionAsset
         moveAction = InputSystem.actions.FindAction("Move");
@@ -95,7 +92,6 @@ public class PlayerMovement : MonoBehaviour
        moveInput = moveAction.ReadValue<Vector2>();
        mouseInput = mouseAction.ReadValue<Vector2>();
        sprintInput = sprintAction.ReadValue<float>();
-       quitInput = quitAction.ReadValue<float>(); // remove later
        aiming();
        attacking();
        toggleInventory();
@@ -108,19 +104,9 @@ public class PlayerMovement : MonoBehaviour
 
         Move();
         Aiming();
-        CloseGame(); // remove later
 
     }
 
-    // remove later
-    private void CloseGame()
-    {
-        if (quitInput == 1)
-        {
-            Debug.Log("Game close");
-            Application.Quit();
-        }
-    }
 
     public Vector2 AimDirection
     {
