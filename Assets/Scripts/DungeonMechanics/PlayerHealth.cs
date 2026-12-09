@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class PlayerHealth : MonoBehaviour
 {
@@ -7,6 +8,8 @@ public class PlayerHealth : MonoBehaviour
     [SerializeField] private float waitForPlayerDeath = 0.5f;
 
     [SerializeField] private HealthBarUI healthBar;
+
+    [SerializeField] private ResetSO resetSO;
 
     private AudioSource audioSource;
 
@@ -35,6 +38,7 @@ public class PlayerHealth : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
 
         audioSource = GetComponent<AudioSource>();
+
     }
 
 // When enemy script calls this function it passes in how much damage to deal to the player
@@ -66,6 +70,8 @@ public void TakeDamage(float amount)
             
 
            StartCoroutine(PlayerDeath());
+
+
         }
     }
 
@@ -77,6 +83,9 @@ public void TakeDamage(float amount)
         yield return new WaitForSeconds(waitForPlayerDeath);
 
         Destroy(gameObject);
+
+                   resetSO.ResetPlayerInventory();
+           SceneManager.LoadScene("Shop");
 
     }
 }

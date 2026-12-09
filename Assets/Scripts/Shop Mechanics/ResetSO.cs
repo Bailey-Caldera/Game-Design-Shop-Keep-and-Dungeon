@@ -28,4 +28,10 @@ public class ResetSO : MonoBehaviour
         int shelf2InvLength = shelf2.inventoryItems.Length;
         Array.Clear(shelf2.inventoryItems, 0, shelf2InvLength);
     }
+
+    public void ResetPlayerInventory()
+    {
+        int playerInvLength = playerInventory.inventoryItems.Length;
+        Array.Clear(playerInventory.inventoryItems, 0, playerInvLength);
+    }
 }

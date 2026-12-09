@@ -110,4 +110,5 @@ public class InventoryManager : MonoBehaviour
             Time.timeScale = 1f;
         }
     }
+
 }

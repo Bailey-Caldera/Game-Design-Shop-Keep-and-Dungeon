@@ -1243,6 +1243,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3420474208974590081, guid: 9edd88e5a1442ad4ca9ff48bd5cd5459, type: 3}
+      propertyPath: resetSO
+      value: 
+      objectReference: {fileID: 293196183}
+    - target: {fileID: 3420474208974590081, guid: 9edd88e5a1442ad4ca9ff48bd5cd5459, type: 3}
       propertyPath: healthBar
       value: 
       objectReference: {fileID: 1430738577}
@@ -12309,6 +12313,7 @@ GameObject:
   - component: {fileID: 293196178}
   - component: {fileID: 293196181}
   - component: {fileID: 293196182}
+  - component: {fileID: 293196183}
   m_Layer: 0
   m_Name: Manager
   m_TagString: Untagged
@@ -12406,6 +12411,22 @@ MonoBehaviour:
   - {fileID: 1720248369}
   - {fileID: 555461945}
   enemyPrefab: {fileID: 5354532365391467752, guid: 0293c771a5ae16145b931bc7eda7f949, type: 3}
+--- !u!114 &293196183
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 293196177}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b727d972402ae3e4e9a27c82003f4b41, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResetSO
+  shopStatInfo: {fileID: 0}
+  playerInventory: {fileID: 11400000, guid: a9d448b527acf2f4985c7382c25143d2, type: 2}
+  shelf1: {fileID: 0}
+  shelf2: {fileID: 0}
 --- !u!1 &297042683
 GameObject:
   m_ObjectHideFlags: 0
